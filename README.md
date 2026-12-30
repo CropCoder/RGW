@@ -9,7 +9,8 @@ RGW is an independent, public, literature-curated scientific resource for diseas
 ## Platform / 平台
 
 - Institutional-style bilingual interface, English / 简体中文.
-- Search, filter and sort curated records without logging in. Gene symbols and original bibliographic titles retain the original publication language.
+- Faceted catalog with live contextual counts, multiple selections (OR within a facet, AND across facets), scoped search, removable filter chips, sorting and pagination. The URL records the search state so results can be bookmarked or shared. No login is required.
+- Each gene record has its own static URL, for example [Lr10](https://cropcoder.github.io/RGW/genes/lr10/) and [Fhb1/TaHRC](https://cropcoder.github.io/RGW/genes/fhb1-tahrc/). Opening the record from the catalog carries the selected query back to the catalog. Gene symbols, donor names and original bibliographic titles remain as reported.
 - Weekly PubMed literature surveillance with bilingual research notes and evidence status. The newest PubMed studies do not become cloned-gene records automatically.
 - Public feedback through GitHub Issues; a GitHub account is needed only to submit or discuss an issue.
 - The website does not offer dataset export controls. Static resources are necessarily readable from a public source repository.
@@ -53,7 +54,9 @@ Traffic counts are aggregate visits, not GitHub repository page views. The proje
 ## Source files / 源文件
 
 - `index.html` / UI; supporting CSS and JavaScript if present.
-- `curation.psv` / canonical curated gene records; `python3 build-data.py` regenerates `data.js`, `genes.json`, `genes.tsv`.
+- `curation.psv` / canonical curated gene records; `python3 build-data.py` regenerates `data.js`, `genes.json`, `genes.tsv` and the static gene detail pages. Commit all generated additions/changes together.
+- `generate-gene-pages.py` and `genes/detail-template.html` / generator and bilingual shared template. `genes/<slug>/index.html` is a real static entry point; slugs derive from the lower-case gene symbol, replacing non-ASCII-alphanumeric runs with a hyphen. The generator checks for duplicate slugs. Existing generated routes are retained when a record is removed, showing an honest missing-record state.
+- `genes/detail.js`, `genes/detail.css` / shared record rendering and styles. Each detail page reads the same root `data.js`, so data edits do not require separate record content maintenance.
 - `reference_metadata.json` / cited primary-study bibliographic titles and known identifiers.
 - `DATA_AUDIT.md` / audit methodology, coverage, and limitations.
 - `literature.json` / PubMed literature feed and research notes.

@@ -45,3 +45,7 @@ with (root/'genes.tsv').open('w',encoding='utf-8',newline='') as out:
     w.writerow(['gene','disease','chromosome','protein','donor','year','record_type','locus_group','aliases','gene_id','sequence_accessions','primary_reference','primary_title','additional_references','evidence','audit_note'])
     for r in records:w.writerow([r['gene'],'; '.join(r['disease']),r['chromosome'],r['protein'],r['donor'] or '',r['year'],r['record_type'],r['locus_group'],r['aliases'],r['gene_id'],r['sequence_accessions'],r['reference']['link'],r['reference']['title'],'; '.join(x['link'] for x in r['references'][1:]),r['evidence'],r['audit_note']])
 print(len(records),'records',Counter(d for r in records for d in r['disease']),Counter(r['record_type'] for r in records))
+
+# Keep concrete gene detail paths synchronized with each data rebuild.
+import subprocess, sys
+subprocess.run([sys.executable, str(root / 'generate-gene-pages.py')], check=True)
