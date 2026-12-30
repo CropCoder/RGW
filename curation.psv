@@ -1,0 +1,72 @@
+gene|disease|chromosome|protein|donor|year|link|evidence
+Lr34/Yr18/Sr57/Pm38|Leaf rust;Stripe rust;Stem rust;Powdery mildew|7DS|ABC transporter|Triticum aestivum|2009|https://doi.org/10.1126/science.1171410|Multi-pathogen quantitative adult-plant resistance; one locus, multiple names.
+Lr21|Leaf rust|1DS|NLR|Aegilops tauschii|2003|https://pmc.ncbi.nlm.nih.gov/articles/PMC1462593/|Map-based cloning and stable transformation.
+Lr22a|Leaf rust|2DS|NLR|Aegilops tauschii|2017|https://doi.org/10.1038/nbt.3877|Cultivar-specific chromosome assembly and mutagenesis.
+Lr47|Leaf rust|7AS|NLR|Aegilops speltoides|2023|https://doi.org/10.1038/s41467-023-41833-2|Wild-relative introgression; functionally cloned.
+Lr.ace-4A (likely Lr30)|Leaf rust|4A|NLR|Durum wheat PI 192051|2025|https://doi.org/10.1038/s41467-025-64428-5|Genome-assisted cloning and complementary functional evidence for Lr.ace-4A. The study supports Lr30 as a likely synonym; equivalence is not assumed for every named Lr30 accession. Mapped near the 4AS centromere in PI 192051.
+Yr5/YrSP|Stripe rust|2BL|BED-NLR|Triticum aestivum|2018|https://doi.org/10.1038/s41477-018-0236-4|YrSP is a truncated allele of Yr5; grouped by locus.
+Yr7|Stripe rust|2BL|BED-NLR|Triticum aestivum|2018|https://doi.org/10.1038/s41477-018-0236-4|Distinct resistance gene linked to Yr5.
+Yr15/WTK1|Stripe rust|1BS|Tandem kinase-pseudokinase|Wild emmer|2018|https://doi.org/10.1038/s41467-018-06138-9|Map-based cloning and mutational evidence.
+YrU1|Stripe rust|5A|ANK-NLR-WRKY|Triticum urartu PI428309|2020|https://doi.org/10.1038/s41467-020-15139-6|Integrated domains; map-based cloning.
+Yr26/Yr24/YrCH42/YrG22|Stripe rust|1B|Transmembrane protein|Triticum aestivum|2026|https://doi.org/10.1038/s41467-026-76091-5|Silencing, mutation analysis, complementation; synonymous names.
+Sr6|Stem rust|2DS|BED-NLR|Triticum aestivum|2025|https://doi.org/10.1038/s41467-025-60033-8|Accelerated mutational cloning.
+Sr22|Stem rust|7AL|NLR|Triticum monococcum|2016|https://doi.org/10.1038/nbt.3543|MutRenSeq; cloned from wheat Schomburgk.
+Sr45|Stem rust|1DS|NLR|Aegilops tauschii|2016|https://doi.org/10.1038/nbt.3543|MutRenSeq.
+Sr26|Stem rust|6AL|NLR|Thinopyrum ponticum|2021|https://doi.org/10.1038/s41467-021-23738-0|Alien introgression, distinct from Sr61.
+Sr61|Stem rust|6A|NLR|Thinopyrum ponticum|2021|https://doi.org/10.1038/s41467-021-23738-0|Cloned and stacked with Sr26.
+Sr62|Stem rust|1Sh|Tandem kinase|Aegilops sharonensis AS-1644|2022|https://doi.org/10.1038/s41467-022-29132-8|Positional mapping, mutagenesis and transgenesis.
+Pm13|Powdery mildew|3Sl#1S|Kinase-MLKL-like|Aegilops longissima|2024|https://doi.org/10.1038/s41467-024-46814-7|Map-based cloning.
+Pm57|Powdery mildew|2SsL|Tandem kinase-vWA|Aegilops searsii|2024|https://doi.org/10.1038/s41467-024-49257-2|Alien resistance.
+Stb16q|Septoria tritici blotch|3D|Cysteine-rich receptor-like kinase|TA4152-19|2021|https://doi.org/10.1038/s41467-020-20685-0|Mutagenesis and stable transformation.
+Stb15|Septoria tritici blotch|6A|Lectin receptor-like kinase|Triticum aestivum Arina|2025|https://doi.org/10.1038/s41477-025-01920-2|Transgenic resistance to avirulent isolates.
+Lr1|Leaf rust|5DL|NLR|T. aestivum 87E03-S2B1|2007|https://doi.org/10.1007/s11103-007-9201-8|Map-based cloning, transgenic lines.
+Lr10|Leaf rust|1AS|NLR|T. aestivum ThatcherLr10|2003|https://doi.org/10.1073/pnas.2435133100|Map-based isolation; linked RGA2 required.
+Lr9/Lr58|Leaf rust|6BL|Tandem kinase-vWA|Aegilops umbellulata|2023|https://doi.org/10.1038/s41588-023-01401-2|Identical CDS; breakpoint, haplotype and cytogenetic evidence supports the same original 6BL introgression in the tested lines. Historical Lr58 assignment to 2BL from Ae. triuncialis is not a second proven introgression.
+Lr14a|Leaf rust|7BL|ANK-transmembrane|T. aestivum ArinaLrFor|2021|https://doi.org/10.1038/s41467-020-20777-x|Membrane protein, race-specific resistance.
+Lr42|Leaf rust|1DS|NLR|Aegilops tauschii|2022|https://doi.org/10.1038/s41467-022-30784-9|BSR-seq and cloning.
+Lr67/Yr46/Sr55/Pm46|Leaf rust;Stripe rust;Stem rust;Powdery mildew|4DL|Hexose transporter|T. aestivum|2015|https://doi.org/10.1038/ng.3439|Partial multi-pathogen adult-plant resistance; single locus.
+Yr36/WKS1|Stripe rust|6BS|Kinase-START|Wild emmer FA15-3|2009|https://doi.org/10.1126/science.1166289|Temperature-dependent partial resistance.
+Yr10/YrNAM|Stripe rust|1BS|NAM-BED|T. aestivum Moro|2023|https://doi.org/10.1038/s41467-023-39993-2|2024 correction established YrNAM as authentic Yr10, not older NLR candidate Yr10CG: https://doi.org/10.1038/s41467-024-47513-z.
+Sr33|Stem rust|1DS|NLR|Ae. tauschii|2013|https://doi.org/10.1126/science.1239028|Mla ortholog; Ug99 resistance.
+Sr35|Stem rust|3AL|NLR|T. monococcum|2013|https://doi.org/10.1126/science.1239022|Transferred into common wheat; Ug99 resistance.
+Sr21|Stem rust|2AL|NLR|T. monococcum|2018|https://doi.org/10.1371/journal.pgen.1007287|Temperature-dependent resistance, transformation validation.
+Sr60/WTK2|Stem rust|5AmS|Tandem kinase|T. monococcum|2020|https://doi.org/10.1111/nph.16169|Map-based cloning, transformed into Fielder.
+Pm1a|Powdery mildew|7AL|NLR|T. aestivum|2021|https://doi.org/10.1111/nph.17075|Stable transformation, AvrPm1a recognition.
+Pm2a|Powdery mildew|5DS|NLR|T. aestivum Ulka|2016|https://doi.org/10.1186/s13059-016-1082-1|MutChromSeq and allelic mutants.
+Pm3b|Powdery mildew|1AS|NLR|T. aestivum Chul|2004|https://doi.org/10.1046/j.1365-313X.2003.01977.x|Pm3 multi-allelic series; this record primary cloned allele.
+Pm8|Powdery mildew|1RS|NLR|Secale cereale Petkus|2013|https://doi.org/10.1111/tpj.12345|Ortholog of Pm3, susceptible to many current races.
+Pm17|Powdery mildew|1RS|NLR|Secale cereale Insave|2018|https://doi.org/10.1007/s11103-018-0780-3|Related to Pm8, introgressed via 1AL.1RS.
+Pm4b|Powdery mildew;Wheat blast|2AL|Kinase-C2-transmembrane|T. aestivum|2021|https://doi.org/10.1038/s41477-021-00869-2|Two alternative splice isoforms required for powdery mildew resistance. Pm4b also mediated AVR-Rmg8-dependent blast resistance in tested seedling assays; this does not establish universal field resistance: https://doi.org/10.1038/s41477-024-01718-8. Rmg7 is another functional Pm4 allele, not an independent locus.
+Pm24/WTK3|Powdery mildew|1DS|Tandem kinase|T. aestivum Hulutou|2020|https://doi.org/10.1038/s41467-020-14294-0|Rare gain-of-function allele.
+Pm60|Powdery mildew|7AL|NLR|T. urartu|2018|https://doi.org/10.1111/nph.14964|VIGS and stable transformation; alleles Pm60a/b: https://doi.org/10.1111/tpj.15771.
+Fhb1/TaHRC|Fusarium head blight|3BS|Histidine-rich calcium-binding protein|T. aestivum Sumai 3|2019|https://doi.org/10.1038/s41588-019-0425-8|Resistance-associated deletion of susceptibility factor. Independent study https://doi.org/10.1038/s41588-019-0426-7; prior PFT candidate not counted.
+Fhb7|Fusarium head blight|7E|Glutathione S-transferase|Thinopyrum elongatum; Thinopyrum ponticum|2020|https://doi.org/10.1126/science.aba5435|Reported GST-mediated trichothecene detoxification. A negative study reported context-dependent outcomes: https://doi.org/10.1111/pbi.14021. Positive transgenic and knockout validation in 2024: https://doi.org/10.1094/PHYTO-03-24-0106-SC. In 2026 editing two GST alleles independently confirmed causality in tested wheat backgrounds: https://doi.org/10.1094/PHYTO-04-26-0143-R. Evolutionary origin and broad transferability remain separate questions.
+Stb6|Septoria tritici blotch|3AS|Wall-associated receptor kinase|T. aestivum|2018|https://doi.org/10.1038/s41588-018-0051-x|Map-based cloning and stable transformation.
+Sr13|Stem rust|6AL|NLR|Triticum durum|2017|https://doi.org/10.1073/pnas.1706277114|CNL13 validated in Fielder; multiple resistant haplotypes; stronger at high temperature.
+Sr9|Stem rust|2BL|NLR|Triticum spp.|2023|https://doi.org/10.1038/s41467-023-42747-9|Cloned allelic series Sr9a,b,d,e_h1,e_h2,g,h; one locus.
+Sr50|Stem rust|1RS|NLR|Secale cereale|2015|https://doi.org/10.1038/nplants.2015.186|Physical mapping, mutation, complementation; distinct from Sr31.
+Sr46|Stem rust|2DS|NLR|Ae. tauschii|2019|https://doi.org/10.1038/s41587-018-0007-9|AgRenSeq, stable transgenesis.
+Sr66/SrTA1662|Stem rust|1DS|NLR|Ae. tauschii TA1662|2024|https://doi.org/10.1038/s41586-024-07808-z|Direct transgenic validation; formerly SrTA1662, AgRenSeq cloning candidate in 2019: https://doi.org/10.1038/s41587-018-0007-9.
+Sr43|Stem rust|7D|Kinase fusion|Thinopyrum elongatum|2023|https://doi.org/10.1038/s41588-023-01402-1|Transgenic validation, kinase fused to two unknown domains.
+Yr27|Stripe rust|2BS|NLR|T. aestivum Kariega|2022|https://doi.org/10.1038/s41588-022-01022-1|Allelic to Lr13; different pathogen specificity, not synonyms.
+Pm5e/RXL|Powdery mildew|7BL|Paired NLR|T. aestivum|2020|https://doi.org/10.1111/nph.16762|Rare nucleotide variant in Pm5e; subsequent mutagenesis, silencing and editing directly validate the co-required atypical NLR pair: https://doi.org/10.1111/pbi.14584.
+Pm21|Powdery mildew|6VS|NLR|Dasypyrum villosum|2018|https://doi.org/10.1016/j.molp.2018.02.013|Strong resistance, independent cloning; ortholog Pm12 distinct.
+Pm12|Powdery mildew|6SS|NLR|Aegilops speltoides|2023|https://doi.org/10.1016/j.xplc.2022.100472|Ortholog of Pm21, different cell death activity.
+Pm41|Powdery mildew|3BL|NLR|Wild emmer IW2|2020|https://doi.org/10.1111/nph.16761|Map-based cloning and transformation.
+Pm55a/Pm55b|Powdery mildew|5VS|NLR|Dasypyrum villosum|2024|https://doi.org/10.1038/s41467-024-44796-0|Alleles differ in interaction with inhibitor and resistance developmental differences.
+Pm69|Powdery mildew|6BL|NLR|Wild emmer G305-3M|2024|https://doi.org/10.1016/j.xplc.2023.100646|Long-read sequencing and mutant RNA-seq.
+PmAeu1|Powdery mildew|2UL|NLR|Ae. umbellulata AE1617|2024|https://doi.org/10.1016/j.xplc.2024.101070|BSR-seq plus PacBio and transformation.
+Pm26/MlIW170|Powdery mildew|2BS|Paired NLR|Wild emmer|2025|https://doi.org/10.1038/s41588-025-02208-z|TdCNL1 and TdCNL5 pair.
+Pm68/MlIW39/PmWR183|Powdery mildew|2BS|Paired NLR|T. durum TRI1796 and wild emmer|2025|https://doi.org/10.1038/s41467-025-64048-z|Functional paired alleles; MlIW39 study https://doi.org/10.1038/s41467-025-64052-3.
+Pm6Sl|Powdery mildew|6Sl|BED-NLR|Ae. longissima|2024|https://doi.org/10.1038/s41467-024-52670-2|Integrated CC-BED module.
+Pm36/WTK7|Powdery mildew|5BL|Tandem kinase-transmembrane|Wild emmer|2024|https://doi.org/10.1038/s41467-024-47497-w|Membrane-associated tandem kinase.
+Lr13/LrZH22/Ne2|Leaf rust|2BS|NLR|T. aestivum Zhoumai 22|2021|https://doi.org/10.1016/j.molp.2021.05.009|High-temperature resistance; pleiotropic hybrid necrosis. Yr27 is a different functional allele at the same locus. Independent study https://doi.org/10.1016/j.molp.2021.05.010.
+Yr84/YrTD121|Stripe rust|1BS|Paired NLR|Wild emmer PI 487260; TD121|2025|https://doi.org/10.1038/s41588-025-02203-4|Distinct donor-specific functional haplotypes at the same reported locus; both members of each NLR pair required. Independent TD121 cloning and validation: https://doi.org/10.1038/s41588-025-02207-0.
+Yr87/Lr85|Stripe rust;Leaf rust|6 (donor group)|NLR with two LRR domains|Ae. sharonensis; Ae. longissima|2024|https://doi.org/10.1038/s41467-024-54068-6|One NLR validated against both rust diseases in wheat; not effective against tested stem rust or powdery mildew pathogens.
+Yr28/YrAS2388R/YrAet672|Stripe rust|4DS|NLR|Aegilops tauschii|2019|https://doi.org/10.1038/s41467-019-11872-9|YrAS2388R has duplicated 3-prime untranslated regions and alternative splicing; mutation and transformation support resistance. Related haplotype study: https://doi.org/10.1007/s00122-022-04221-w. Do not infer identical regulatory regions or phenotypes from protein identity.
+Yr83|Stripe rust|6RL (donor)|NLR-transposase fusion|Rye via triticale Rozovskaya|2026|https://doi.org/10.1038/s41477-026-02248-1|Cloning and transgenic wheat validation; Harbinger-derived nuclease domain required for the observed resistance.
+Pm7C|Powdery mildew|7C (donor)|NLR with two LRR domains|Ae. caudata S740-69|2026|https://doi.org/10.1038/s41467-026-79327-6|Donor-derived gene cloned using collinearity, map-based methods and donor transcriptome; Chinese Spring 7D interval is syntenic, not the cloned donor locus.
+PmD479|Powdery mildew|2BL|NLR|Wild emmer DIC479|2026|https://doi.org/10.1111/pbi.70704|Mapped and validated NLR148 through wheat transgenesis; allelism with nearby resistance loci remains unresolved.
+Pm52/Pm6|Powdery mildew|2BL (2G introgression)|NLR-PRK|T. timopheevii via Liangxing 99 and Jimai 22|2025|https://doi.org/10.1016/j.xplc.2025.101569|Map-based cloning and functional validation; NLR with integrated protein kinase domain; distinct from Pm6Sl.
+Rmg7|Wheat blast|2AL|Kinase-C2-transmembrane|Tetraploid wheat St24|2024|https://doi.org/10.1038/s41477-024-01711-1|Molecularly cloned functional Pm4 allele recognizing AVR-Rmg8; related to Pm4b but retained as a separate allele record, not an independent locus.
+Rmg8|Wheat blast|2BL|Kinase-C2-transmembrane|Common wheat S-615|2024|https://doi.org/10.1038/s41477-024-01711-1|B-genome homoeologue of Pm4/Rmg7; resistance to tested wheat blast isolates carrying AVR-Rmg8, ineffective against powdery mildew.
