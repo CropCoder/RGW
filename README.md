@@ -8,13 +8,13 @@ RGW is an independent, public, literature-curated scientific resource for diseas
 
 ## Platform / 平台
 
-- Institutional-style bilingual interface, English / 简体中文.
+- Unified institutional-style bilingual header and footer on the catalog and every record page. The language switch stays visible at the right of the navigation; footer links group research, curation and open-development resources.
 - Faceted catalog with live contextual counts, multiple selections (OR within a facet, AND across facets), scoped search, removable filter chips, sorting and pagination. The URL records the search state so results can be bookmarked or shared. No login is required.
 - Each gene record has its own static URL, for example [Lr10](https://cropcoder.github.io/RGW/genes/lr10/) and [Fhb1/TaHRC](https://cropcoder.github.io/RGW/genes/fhb1-tahrc/). Opening the record from the catalog carries the selected query back to the catalog. Gene symbols, donor names and original bibliographic titles remain as reported.
 - Weekly PubMed literature surveillance with bilingual research notes and evidence status. The newest PubMed studies do not become cloned-gene records automatically.
 - Public feedback through GitHub Issues; a GitHub account is needed only to submit or discuss an issue.
 - The website does not offer dataset export controls. Static resources are necessarily readable from a public source repository.
-- An aggregate seven-day visitor panel uses GoatCounter when a valid site is configured. It otherwise reports that analytics is disabled or unavailable, not zero.
+- An accessible seven-day visitor line chart uses GoatCounter when a valid site is configured. It otherwise reports that analytics is disabled or unavailable, not zero.
 - Pure HTML, CSS and JavaScript; no web server, registration or user database.
 
 ## Quick start / 本地预览
@@ -49,11 +49,11 @@ Current Pages configuration: **Deploy from a branch → main → /(root)**. Auth
 
 ### Visitor statistics / 访问统计
 
-Traffic counts are aggregate visits, not GitHub repository page views. The project has selected GoatCounter, with the public site code `cropcoder`. Enable [public visitor counts](https://www.goatcounter.com/help/visitor-counter) in the provider settings and verify the account email. No API key or password belongs in this repository. Once configured, the official cookieless counter sends visit metrics. When the footer is visible, the browser reads the latest seven completed UTC dates from the public counter, caches only aggregate counts for up to four hours, and distinguishes unavailable data from true zero. `scripts/update_traffic.py` can also refresh a static snapshot; on error, it retains the preceding verified snapshot. Counts may lag and may undercount due to blocking or visit deduplication.
+Traffic counts are aggregate visits, not GitHub repository page views. The project has selected GoatCounter, with the public site code `cropcoder`. Enable [public visitor counts](https://www.goatcounter.com/help/visitor-counter) in the provider settings and verify the account email. No API key or password belongs in this repository. Once configured, the official cookieless counter sends visit metrics. When the footer is visible, the browser reads the latest seven completed UTC dates from the public counter, caches only aggregate counts for up to four hours, and distinguishes unavailable data from true zero. The responsive SVG trend chart includes an accessible daily count table; missing dates are gaps rather than zero values. The same footer is rendered on all individual records. `scripts/update_traffic.py` can also refresh a static snapshot; on error, it retains the preceding verified snapshot. Counts may lag and may undercount due to blocking or visit deduplication.
 
 ## Source files / 源文件
 
-- `index.html` / UI; supporting CSS and JavaScript if present.
+- `index.html` / catalog UI; `assets/site-shell.css`, `assets/site-shell.js` / common responsive header and bilingual footer; `assets/traffic-chart.css`, `assets/traffic-chart.js` / shared visitor line chart and public analytics handling.
 - `curation.psv` / canonical curated gene records; `python3 build-data.py` regenerates `data.js`, `genes.json`, `genes.tsv` and the static gene detail pages. Commit all generated additions/changes together.
 - `generate-gene-pages.py` and `genes/detail-template.html` / generator and bilingual shared template. `genes/<slug>/index.html` is a real static entry point; slugs derive from the lower-case gene symbol, replacing non-ASCII-alphanumeric runs with a hyphen. The generator checks for duplicate slugs. Existing generated routes are retained when a record is removed, showing an honest missing-record state.
 - `genes/detail.js`, `genes/detail.css` / shared record rendering and styles. Each detail page reads the same root `data.js`, so data edits do not require separate record content maintenance.
