@@ -1,32 +1,63 @@
 # RGW | Resistance Genes of Wheat
-A static, literature-curated catalogue of molecularly cloned wheat disease-resistance genes, including functionally characterised introgressions from wheat relatives. Intended for research reference, not a claim to be exhaustive.
+**小麦抗病基因资源整合与信息检索平台**
 
-## Quick start
-Open `index.html` in a browser, or serve the folder using `python3 -m http.server 8000`. No build system, API, database, tracking scripts or external JavaScript dependencies.
+RGW is an independent, public, literature-curated scientific resource for disease-resistance genes of wheat and its relatives. The catalog links reported loci, donor materials, protein classes, functional evidence and primary references. It is a research reference, not an exhaustive or clinically/breeding-validated database.
 
-## Data curation
-- Each record links to primary literature; review papers were used to discover candidates.
+**Website:** https://cropcoder.github.io/RGW/  
+**Source and feedback:** https://github.com/CropCoder/RGW · [Issues](https://github.com/CropCoder/RGW/issues)
+
+## Platform / 平台
+
+- Institutional-style bilingual interface, English / 简体中文.
+- Search, filter and sort curated records without logging in. Gene symbols and original bibliographic titles retain the original publication language.
+- Weekly PubMed literature surveillance with bilingual research notes and evidence status. The newest PubMed studies do not become cloned-gene records automatically.
+- Public feedback through GitHub Issues; a GitHub account is needed only to submit or discuss an issue.
+- The website does not offer dataset export controls. Static resources are necessarily readable from a public source repository.
+- An aggregate seven-day visitor panel uses GoatCounter when a valid site is configured. It otherwise reports that analytics is disabled or unavailable, not zero.
+- Pure HTML, CSS and JavaScript; no web server, registration or user database.
+
+## Quick start / 本地预览
+
+```sh
+python3 -m http.server 8000
+```
+
+Open http://localhost:8000/ so that the static JSON resources can load. The main gene dataset is data release 0.2 (71 curated records, seven disease categories). A record is not necessarily a distinct physical locus.
+
+## Data curation / 数据收录
+
+- Each record links to primary literature; reviews are useful for candidate discovery.
 - Multiple names for the same locus are retained in one record when established; co-required paired genes are grouped. Uncertain aliases and homologs are not automatically merged.
-- Chromosome names may identify a wheat recipient chromosome or the donor chromosome, so they are **not standardized reference coordinates**. Unknown fields are explicitly marked; no inferred gene identifiers or sequence accessions.
-- Named loci supported by molecular cloning and functional evidence are prioritised; mapping-only candidates, susceptibility genes without documented resistance alleles, and insect-only traits are excluded. Published causal-gene controversies remain explicitly flagged.
-- This is version 0.2, curated December 2026. Coverage is incomplete; readers should check primary work before using any record in a manuscript or breeding decision.
+- Chromosome names may identify a wheat recipient chromosome or a donor chromosome; they are **not standardized reference coordinates**. Unknown fields are explicitly marked.
+- Named loci supported by molecular cloning and functional evidence are prioritized. Mapping-only candidates and association signals are kept separate from curated cloned genes. Published causal-gene controversies remain flagged.
+- PubMed feed entries are bibliographic metadata and research notes, not proof of a cloned gene. Only after checking primary evidence, allelic relationships, validation and donor identity should the core gene records be updated.
+- Baseline data release 0.2 curated December 2026. See the curation section of the portal for scope.
 
-### Discovery reviews
+### Review literature
+
 - [The Spectrum of Diverse Disease-Resistance Genes Cloned and Characterized in the Triticeae Tribe (2025)](https://doi.org/10.1146/annurev-phyto-121323-031121)
 - [The diversity of cloned wheat powdery mildew resistance genes and the resistance mechanisms (2026)](https://doi.org/10.1007/s44412-026-00008-8)
 - [Wheat resistance to Fusarium head blight and breeding strategies (2025)](https://doi.org/10.1007/s44297-025-00048-1)
 - [Adult plant resistance genes in wheat: mechanisms, interactions, and breeding strategies for durable rust resistance (2026)](https://doi.org/10.1007/s44412-026-00020-y)
 
-## Deployment
-Push the static site files to the root of the default branch of a public GitHub repository. In **Settings → Pages**, choose **Deploy from a branch**, select the default branch and `/(root)`, then Save. Verify the live URL displayed by GitHub. For CropCoder/RGW the expected URL is https://cropcoder.github.io/RGW/ (not live until Pages deploys).
+## Maintenance / 维护
 
-## Files
-`index.html` (interface), `data.js` (browser dataset), `genes.json` and `genes.tsv` (portable dataset). All record text is paraphrased and source-linked.
+A weekly RGW literature review searches PubMed with overlapping date windows, verifies article metadata, deduplicates PMIDs and prepares original English/Chinese notes. The published literature index is updated by an authenticated maintainer so GitHub Pages rebuilds from the main branch. Automatic candidate discovery is distinct from curation of a confirmed gene record. Failed searches must preserve existing records and not claim there were no relevant studies.
 
-\`curation.psv\` is the pipe-delimited editable source; run \`python3 build-data.py\` to regenerate all exports. Record counts are not independent physical-locus counts.
+Current Pages configuration: **Deploy from a branch → main → /(root)**. Authenticated maintainer commits trigger the Pages build. A commit made using a workflow's default `GITHUB_TOKEN` does not trigger branch-source Pages builds. Do not run two independent writers to the literature index.
 
-## v0.2 pre-release curation update
-- Corrected Lr9/Lr58 shared-introgression evidence and Lr.ace-4A/Lr30 synonym uncertainty.
-- Added direct validation and comparison references for Pm5e/RXL and Fhb7.
-- Added nine records representing recent cloned genes and functional alleles, including wheat blast. Pm4b and Rmg7 are distinct functional alleles of the same 2AL locus; Yr84 and YrTD121 are grouped as related paired-NLR haplotypes.
-- Counts represent curated database records, not a count of independent loci. Original v0.1 files remain preserved separately.
+### Visitor statistics / 访问统计
+
+Traffic counts are aggregate visits, not GitHub repository page views. Register a site at [GoatCounter](https://www.goatcounter.com/signup), enable [public visitor counts](https://www.goatcounter.com/help/visitor-counter), and configure the actual public site code in `traffic.json`. No API key or password belongs in this repository. The interface enables the official cookieless counter only when configured. `scripts/update_traffic.py` refreshes the latest seven completed UTC dates from the public counter; on error, it retains the preceding verified snapshot. Counts may lag and may undercount due to blocking or visit deduplication.
+
+## Source files / 源文件
+
+- `index.html` / UI; supporting CSS and JavaScript if present.
+- `curation.psv` / canonical curated gene records; `python3 build-data.py` regenerates `data.js`, `genes.json`, `genes.tsv`.
+- `literature.json` / PubMed literature feed and research notes.
+- `traffic.json` / aggregate visitor statistic configuration and verified snapshot.
+- `CONTRIBUTING.md` and GitHub issue templates / corrections and feedback.
+
+## Contribution & citation
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Use the original primary publication DOI or PMID for scientific evidence; cite the RGW website and data release when describing how the records were found. RGW is an independent resource and does not claim affiliation with NCBI. The public source is intentionally available for transparent curation; a formal code/data license has not yet been selected.

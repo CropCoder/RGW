@@ -1,0 +1,26 @@
+name: Validate PubMed literature intake
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: rgw-pubmed-validation
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NCBI_EMAIL: ${{ vars.NCBI_EMAIL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B scripts/update_literature.py --output literature.json --days 84
+      - name: Save proposed literature file
+        uses: actions/upload-artifact@v4
+        with:
+          name: rgw-literature-proposed
+          path: literature.json
+          retention-days: 7

@@ -1,0 +1,90 @@
+{
+  "updated_at": "2026-12-29",
+  "query": "(wheat[tiab] OR Triticum[tiab] OR Aegilops[tiab]) AND (resistan*[tiab] OR susceptib*[tiab] OR immunity[tiab]) AND (rust[tiab] OR mildew[tiab] OR fusarium[tiab] OR septoria[tiab] OR zymoseptoria[tiab] OR blotch[tiab] OR blast[tiab] OR bunt[tiab] OR smut[tiab] OR mosaic[tiab] OR disease[tiab] OR pathogen*[tiab])",
+  "articles": [
+    {
+      "pmid": "43174165",
+      "title": "Development of Wheat Germplasm Combining Powdery Mildew Resistance Gene MlIW39 and Leaf Rust Resistance Gene Lr13 and a Multiplex PCR Assay for Their Simultaneous Detection",
+      "authors": "Lina Qiu, Zuhuan Yang, Yiying Li et al.",
+      "journal": "Plants",
+      "published": "2026-12-04",
+      "topic": "Powdery mildew; Leaf rust",
+      "summary_en": "Marker-assisted pyramiding produced line C10 carrying MlIW39 and Lr13; tested yield traits were comparable to a sister line. Not a new gene clone.",
+      "summary_zh": "标记辅助聚合得到同时携带 MlIW39 与 Lr13 的 C10 材料；所测产量性状与姊妹系相近。非新基因克隆。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174165/",
+      "review_status": "abstract_reviewed"
+    },
+    {
+      "pmid": "43132870",
+      "title": "An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat",
+      "authors": "Jason D Zurn, Ural Yunusbaev, Yan Li et al.",
+      "journal": "Nature Genetics",
+      "published": "2026-12-03",
+      "topic": "Stem rust",
+      "summary_en": "Mutagenesis and complementation support Sr39 and Sr32 as PKCL1 allelic variants encoding a kinase fused to a transcription-factor domain.",
+      "summary_zh": "突变与互补实验支持 Sr39/Sr32 为 PKCL1 等位变异，编码激酶与转录因子融合蛋白。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132870/",
+      "review_status": "abstract_reviewed"
+    },
+    {
+      "pmid": "42879785",
+      "title": "A winter wheat genome-wide association study identifies a large effect Fusarium head blight resistance haplotype using diverse lines from US breeding programs",
+      "authors": "Lawrence Tidakbi, Hongliang Wang, Amy Bernardo et al.",
+      "journal": "G3: Genes, Genomes, Genetics",
+      "published": "2026-12-02",
+      "topic": "Fusarium head blight",
+      "summary_en": "GWAS detected a protective 1BL haplotype from Jamestown with reduced DON; this is association evidence, not a cloned causal gene.",
+      "summary_zh": "GWAS 鉴定 Jamestown 的 1BL 抗性单倍型，可降低 DON；属于关联结果，未克隆因果基因。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42879785/",
+      "review_status": "abstract_reviewed"
+    },
+    {
+      "pmid": "43112520",
+      "title": "A Cecropin B gene confers resistance to fusarium crown rot in common wheat",
+      "authors": "Xia Yang, Qirun Qian, Bangcai Zhao et al.",
+      "journal": "Plant Disease",
+      "published": "2026-11-30",
+      "topic": "Fusarium crown rot",
+      "summary_en": "CB overexpression improved resistance and protein assays identified an interaction with TaPK; this is a transgenic resistance-mechanism study.",
+      "summary_zh": "CB 过表达增强茎基腐病抗性；蛋白互作实验支持其与 TaPK 的关联，属转基因抗性机制研究。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112520/",
+      "review_status": "abstract_reviewed"
+    },
+    {
+      "pmid": "43201224",
+      "title": "Genetic dissection of resistance to leaf rust and powdery mildew in wheat transferred through introgression of 5U chromosome from Aegilops triuncialis",
+      "authors": "Gurmanpuneet Singh Dhillon, Pooja Sharma, Vishal Choudhary et al.",
+      "journal": "Physiology and Molecular Biology of Plants",
+      "published": "2026-11-11",
+      "topic": "Leaf rust; Powdery mildew",
+      "summary_en": "Introgression lines and QTL analysis reported seven marker–trait associations; these are candidate regions, not molecularly cloned causal genes.",
+      "summary_zh": "利用 5U 渗入系和 QTL 分析获得七个标记性状关联；为候选区域证据，非分子克隆。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201224/",
+      "review_status": "abstract_reviewed"
+    },
+    {
+      "pmid": "43132789",
+      "title": "An NLR protein with two distinct LRR domains mediates resistance to wheat powdery mildew",
+      "authors": "Yueming Ren, Chao Ma, Xinpei He et al.",
+      "journal": "Nature Communications",
+      "published": "2026-11-02",
+      "topic": "Powdery mildew",
+      "summary_en": "Pm7C from Aegilops caudata encodes an NLR with two LRR regions; its resistance function was validated by mutagenesis, silencing and transgenics.",
+      "summary_zh": "从柱穗山羊草克隆 Pm7C，编码含两个 LRR 区域的 NLR，并通过诱变、沉默与转基因验证。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132789/",
+      "review_status": "abstract_reviewed"
+    },
+    {
+      "pmid": "42966625",
+      "title": "CRISPR/Cas9-Mediated Mutagenesis of Two Alleles Encoding a Glutathione S-Transferase Confirms Their Identity as Fhb7 Conferring Fusarium Head Blight Resistance in Wheat",
+      "authors": "Shahed Safar, Yueqiang Leng, Alireza Poursafar et al.",
+      "journal": "Phytopathology",
+      "published": "2026-10-31",
+      "topic": "Fusarium head blight",
+      "summary_en": "Independent editing of two Fhb7 GST alleles increased wheat susceptibility and DON accumulation, supporting GST causality.",
+      "summary_zh": "独立编辑两个 Fhb7 GST 等位基因后感病程度和 DON 积累上升，支持 GST 为因果基因。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42966625/",
+      "review_status": "abstract_reviewed"
+    }
+  ]
+}
