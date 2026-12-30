@@ -22,7 +22,7 @@ RGW is an independent, public, literature-curated scientific resource for diseas
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000/ so that the static JSON resources can load. The main gene dataset is data release 0.2 (71 curated records, seven disease categories). A record is not necessarily a distinct physical locus.
+Open http://localhost:8000/ so that the static JSON resources can load. The main gene dataset is data release 0.3 (95 curated records, ten disease categories). A record is not necessarily a distinct physical locus.
 
 ## Data curation / 数据收录
 
@@ -31,7 +31,7 @@ Open http://localhost:8000/ so that the static JSON resources can load. The main
 - Chromosome names may identify a wheat recipient chromosome or a donor chromosome; they are **not standardized reference coordinates**. Unknown fields are explicitly marked.
 - Named loci supported by molecular cloning and functional evidence are prioritized. Mapping-only candidates and association signals are kept separate from curated cloned genes. Published causal-gene controversies remain flagged.
 - PubMed feed entries are bibliographic metadata and research notes, not proof of a cloned gene. Only after checking primary evidence, allelic relationships, validation and donor identity should the core gene records be updated.
-- Baseline data release 0.2 curated December 2026. See the curation section of the portal for scope.
+- Data release 0.3 audited on 2026-12-30. [Data audit and coverage](DATA_AUDIT.md) records additions, corrections, evidence types, source boundaries and unverified fields.
 
 ### Review literature
 
@@ -54,6 +54,8 @@ Traffic counts are aggregate visits, not GitHub repository page views. The proje
 
 - `index.html` / UI; supporting CSS and JavaScript if present.
 - `curation.psv` / canonical curated gene records; `python3 build-data.py` regenerates `data.js`, `genes.json`, `genes.tsv`.
+- `reference_metadata.json` / cited primary-study bibliographic titles and known identifiers.
+- `DATA_AUDIT.md` / audit methodology, coverage, and limitations.
 - `literature.json` / PubMed literature feed and research notes.
 - `traffic.json` / aggregate visitor statistic configuration and verified snapshot.
 - `CONTRIBUTING.md` and GitHub issue templates / corrections and feedback.

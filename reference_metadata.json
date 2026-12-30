@@ -1,0 +1,641 @@
+{
+  "https://doi.org/10.1073/pnas.2435133100": {
+    "title": "Map-based isolation of the leaf rust disease resistance gene Lr10 from the hexaploid wheat (Triticum aestivum L.) genome",
+    "year": 2003,
+    "metadata_status": "title_matched"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC1462593/": {
+    "title": "Map-based cloning of leaf rust resistance gene Lr21 from the large and polyploid genome of bread wheat",
+    "year": 2003,
+    "pmid": "12807786",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1046/j.1365-313X.2003.01977.x": {
+    "title": "Genome analysis at different ploidy levels allows cloning of the powdery mildew resistance gene Pm3b from hexaploid wheat",
+    "year": 2004,
+    "pmid": "14756761",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1007/s11103-007-9201-8": {
+    "title": "Leaf rust resistance gene Lr1, isolated from bread wheat (Triticum aestivum L.) is a member of the large psr567 gene family",
+    "year": 2007,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1126/science.1171410": {
+    "title": "A putative ABC transporter confers durable resistance to multiple fungal pathogens in wheat",
+    "year": 2009,
+    "pmid": "19229000",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1126/science.1166289": {
+    "title": "A kinase-START gene confers temperature-dependent resistance to wheat stripe rust",
+    "year": 2009,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/tpj.12345": {
+    "title": "Rye Pm8 and wheat Pm3 are orthologous genes and show evolutionary conservation of resistance function against powdery mildew",
+    "year": 2013,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1126/science.1239028": {
+    "title": "The gene Sr33, an ortholog of barley Mla genes, encodes resistance to wheat stem rust race Ug99",
+    "year": 2013,
+    "pmid": "23811228",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1126/science.1239022": {
+    "title": "Identification of Wheat Gene Sr35 That Confers Resistance to Ug99 Stem Rust Race Group",
+    "year": 2013,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/ng.3439": {
+    "title": "A recently evolved hexose transporter variant confers resistance to multiple pathogens in wheat",
+    "year": 2015,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/nplants.2015.186": {
+    "title": "The wheat Sr50 gene reveals rich diversity at a cereal disease resistance locus",
+    "year": 2015,
+    "pmid": "27251721",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1186/s13059-016-1082-1": {
+    "title": "Rapid gene isolation in barley and wheat by mutant chromosome sequencing",
+    "year": 2016,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/nbt.3543": {
+    "title": "Rapid cloning of disease-resistance genes in plants using mutagenesis and sequence capture",
+    "year": 2016,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/nbt.3877": {
+    "title": "Rapid cloning of genes in hexaploid wheat using cultivar-specific long-range chromosome assembly",
+    "year": 2017,
+    "pmid": "28504667",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1073/pnas.1706277114": {
+    "title": "Identification and characterization of Sr13, a tetraploid wheat gene that confers resistance to the Ug99 stem rust race group",
+    "year": 2017,
+    "pmid": "29078294",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1007/s11103-018-0780-3": {
+    "title": "Evolutionary divergence of the rye Pm17 and Pm8 resistance genes reveals ancient diversity",
+    "year": 2018,
+    "pmid": "30244408",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1016/j.molp.2018.02.013": {
+    "title": "Pm21 from Haynaldia villosa Encodes a CC-NBS-LRR Protein Conferring Powdery Mildew Resistance in Wheat",
+    "year": 2018,
+    "pmid": "29567451",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/nph.14964": {
+    "title": "The NB-LRR gene Pm60 confers powdery mildew resistance in wheat",
+    "year": 2018,
+    "pmid": "29281751",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/tpj.15771": {
+    "title": "Diversity and similarity of wheat powdery mildew resistance among three allelic functional genes at the Pm60 locus",
+    "pmid": "35411560",
+    "metadata_status": "title_matched",
+    "year": 2022
+  },
+  "https://doi.org/10.1371/journal.pgen.1007287": {
+    "title": "Identification and characterization of wheat stem rust resistance gene Sr21 effective against the Ug99 race group at high temperature",
+    "year": 2018,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41588-018-0051-x": {
+    "title": "Wheat receptor-kinase-like protein Stb6 controls gene-for-gene resistance to fungal pathogen Zymoseptoria tritici",
+    "year": 2018,
+    "pmid": "29434355",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-018-06138-9": {
+    "title": "Cloning of the wheat Yr15 resistance gene sheds light on the plant tandem kinase-pseudokinase family",
+    "year": 2018,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41477-018-0236-4": {
+    "title": "BED-domain-containing immune receptors confer diverse resistance spectra to yellow rust",
+    "year": 2018,
+    "pmid": "30150615",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41588-019-0425-8": {
+    "title": "A deletion mutation in TaHRC confers Fhb1 resistance to Fusarium head blight in wheat",
+    "year": 2019,
+    "pmid": "31182809",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41588-019-0426-7": {
+    "title": "Mutation of a histidine-rich calcium-binding-protein gene in wheat confers resistance to Fusarium head blight",
+    "pmid": "31182810",
+    "metadata_status": "title_matched",
+    "year": 2019
+  },
+  "https://doi.org/10.1038/s41587-018-0007-9": {
+    "title": "Resistance gene cloning from a wild crop relative by sequence capture and association genetics",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-019-11872-9": {
+    "title": "An ancestral NB-LRR with duplicated 3′UTRs confers stripe rust resistance in wheat and barley",
+    "year": 2019,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1007/s00122-022-04221-w": {
+    "title": "Haplotype variants of the stripe rust resistance gene Yr28 in Aegilops tauschii",
+    "metadata_status": "title_matched",
+    "year": 2023
+  },
+  "https://doi.org/10.1126/science.aba5435": {
+    "title": "Horizontal gene transfer of Fhb7 from fungus underlies Fusarium head blight resistance in wheat",
+    "year": 2020,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/pbi.14021": {
+    "title": "Functional analysis of the glutathione S-transferases from Thinopyrum and its derivatives on wheat Fusarium head blight resistance",
+    "metadata_status": "title_matched",
+    "year": 2023
+  },
+  "https://doi.org/10.1094/PHYTO-03-24-0106-SC": {
+    "title": "A Glutathione S-Transferase from Thinopyrum ponticum Confers Fhb7 Resistance to Fusarium Head Blight in Wheat",
+    "pmid": "38709206",
+    "metadata_status": "title_matched",
+    "year": 2024
+  },
+  "https://doi.org/10.1094/PHYTO-04-26-0143-R": {
+    "title": "CRISPR/Cas9-Mediated Mutagenesis of Two Alleles Encoding a Glutathione S-Transferase Confirms Their Identity as Fhb7 Conferring Fusarium Head Blight Resistance in Wheat",
+    "pmid": "42966625",
+    "metadata_status": "title_matched",
+    "year": 2026
+  },
+  "https://doi.org/10.1038/s41467-020-14294-0": {
+    "title": "A rare gain of function mutation in a wheat tandem kinase confers resistance to powdery mildew",
+    "year": 2020,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/nph.16761": {
+    "title": "A CNL protein in wild emmer wheat confers powdery mildew resistance",
+    "year": 2020,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/nph.16762": {
+    "title": "A rare single nucleotide variant in Pm5e confers powdery mildew resistance in common wheat",
+    "year": 2020,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/pbi.14584": {
+    "title": "The wheat NLR pair RXL/Pm5e confers resistance to powdery mildew",
+    "pmid": "39840722",
+    "metadata_status": "title_matched",
+    "year": 2025
+  },
+  "https://doi.org/10.1111/nph.16169": {
+    "title": "Wheat gene Sr60 encodes a protein with two putative kinase domains that confers resistance to stem rust",
+    "year": 2020,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-020-15139-6": {
+    "title": "An ankyrin-repeat and WRKY-domain-containing immune receptor confers stripe rust resistance in wheat",
+    "year": 2020,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1016/j.molp.2021.05.009": {
+    "title": "High-temperature wheat leaf rust resistance gene Lr13 exhibits pleiotropic effects on hybrid necrosis",
+    "year": 2021,
+    "pmid": "33965635",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1016/j.molp.2021.05.010": {
+    "title": "Wheat leaf rust resistance gene Lr13 is a specific Ne2 allele for hybrid necrosis",
+    "pmid": "33965633",
+    "metadata_status": "title_matched",
+    "year": 2021
+  },
+  "https://doi.org/10.1038/s41467-020-20777-x": {
+    "title": "A membrane-bound ankyrin repeat protein confers race-specific leaf rust disease resistance in wheat",
+    "year": 2021,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/nph.17075": {
+    "title": "A highly differentiated region of wheat chromosome 7AL encodes a Pm1a immune receptor that recognizes its corresponding AvrPm1a effector from Blumeria graminis",
+    "year": 2021,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41477-021-00869-2": {
+    "title": "Wheat Pm4 resistance to powdery mildew is controlled by alternative splice variants encoding chimeric proteins",
+    "year": 2021,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41477-024-01718-8": {
+    "title": "The wheat powdery mildew resistance gene Pm4 also confers resistance to wheat blast",
+    "pmid": "38898165",
+    "metadata_status": "title_matched",
+    "year": 2024
+  },
+  "https://doi.org/10.1038/s41467-021-23738-0": {
+    "title": "A recombined Sr26 and Sr61 disease resistance gene stack in wheat encodes unrelated NLR genes",
+    "year": 2021,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-020-20685-0": {
+    "title": "A wheat cysteine-rich receptor-like kinase confers broad-spectrum resistance against Septoria tritici blotch",
+    "year": 2021,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-022-30784-9": {
+    "title": "Cloning of the broadly effective wheat leaf rust resistance gene Lr42 transferred from Aegilops tauschii",
+    "year": 2022,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-022-29132-8": {
+    "title": "Aegilops sharonensis genome-assisted identification of stem rust resistance gene Sr62",
+    "year": 2022,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41588-022-01022-1": {
+    "title": "Long-read genome sequencing of bread wheat facilitates disease resistance gene cloning",
+    "year": 2022,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-023-41833-2": {
+    "title": "Cloning of the wheat leaf rust resistance gene Lr47 introgressed from Aegilops speltoides",
+    "year": 2023,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41588-023-01401-2": {
+    "title": "An unusual tandem kinase fusion protein confers leaf rust resistance in wheat",
+    "year": 2023,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1016/j.xplc.2022.100472": {
+    "title": "Orthologous genes Pm12 and Pm21 from two wild relatives of wheat show evolutionary conservation but divergent powdery mildew resistance",
+    "year": 2023,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41588-023-01402-1": {
+    "title": "The wheat stem rust resistance gene Sr43 encodes an unusual protein kinase",
+    "year": 2023,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-023-42747-9": {
+    "title": "Single amino acid change alters specificity of the multi-allelic wheat stem rust resistance locus SR9",
+    "year": 2023,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-023-39993-2": {
+    "title": "Sequencing trait-associated mutations to clone wheat rust-resistance gene YrNAM",
+    "year": 2023,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-024-47513-z": {
+    "title": "The wheat stripe rust resistance gene YrNAM is Yr10",
+    "metadata_status": "title_matched",
+    "year": 2024
+  },
+  "https://doi.org/10.1038/s41467-024-46814-7": {
+    "title": "Wheat powdery mildew resistance gene Pm13 encodes a mixed lineage kinase domain-like protein",
+    "year": 2024,
+    "pmid": "38503771",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-024-47497-w": {
+    "title": "A membrane associated tandem kinase from wild emmer wheat confers broad-spectrum resistance to powdery mildew",
+    "year": 2024,
+    "pmid": "38600164",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-024-44796-0": {
+    "title": "Wheat Pm55 alleles exhibit distinct interactions with an inhibitor to cause different powdery mildew resistance",
+    "year": 2024,
+    "pmid": "38218848",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-024-49257-2": {
+    "title": "Pm57 from Aegilops searsii encodes a tandem kinase protein and confers wheat powdery mildew resistance",
+    "year": 2024,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1016/j.xplc.2023.100646": {
+    "title": "Dissection of a rapidly evolving wheat resistance gene cluster by long-read genome sequencing accelerated the cloning of Pm69",
+    "year": 2024,
+    "pmid": "37415333",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-024-52670-2": {
+    "title": "An Aegilops longissima NLR protein with integrated CC-BED module mediates resistance to wheat powdery mildew",
+    "year": 2024,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1016/j.xplc.2024.101070": {
+    "title": "An integrated pipeline facilitates fast cloning of a new powdery mildew resistance gene from the wheat wild relative Aegilops umbellulata",
+    "year": 2024,
+    "pmid": "39169628",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41477-024-01711-1": {
+    "title": "Evolution of wheat blast resistance gene Rmg8 accompanied by differentiation of variants recognizing the powdery mildew fungus",
+    "year": 2024,
+    "pmid": "38898164",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41586-024-07808-z": {
+    "title": "Origin and evolution of the bread wheat D genome",
+    "year": 2024,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-024-54068-6": {
+    "title": "A single NLR gene confers resistance to leaf and stripe rust in wheat",
+    "year": 2024,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-025-64428-5": {
+    "title": "Genome-assisted identification of wheat leaf rust resistance gene Lr.ace-4A/Lr30",
+    "year": 2025,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41588-025-02208-z": {
+    "title": "An atypical NLR pair TdCNL1/TdCNL5 from wild emmer confers powdery mildew resistance in wheat",
+    "year": 2025,
+    "pmid": "40490514",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1016/j.xplc.2025.101569": {
+    "title": "Wheat powdery mildew resistance gene Pm52/Pm6 from Triticum timopheevii encodes an NLR protein with an integrated PRK domain",
+    "year": 2025,
+    "pmid": "41126526",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-025-64048-z": {
+    "title": "An NLR pair in the Pm68 locus confers powdery mildew resistance in durum and common wheat",
+    "year": 2025,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-025-64052-3": {
+    "title": "Two complementary NLRs from wild emmer wheat confer powdery mildew resistance",
+    "pmid": "41073396",
+    "metadata_status": "title_matched",
+    "year": 2025
+  },
+  "https://doi.org/10.1038/s41467-025-60033-8": {
+    "title": "An optimized disease resistance gene cloning workflow for wheat",
+    "year": 2025,
+    "pmid": "40436835",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41477-025-01920-2": {
+    "title": "Septoria tritici blotch resistance gene Stb15 encodes a lectin receptor-like kinase",
+    "year": 2025,
+    "pmid": "40087541",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41588-025-02203-4": {
+    "title": "Coordinated function of paired NLRs confers Yr84-mediated stripe rust resistance in wheat",
+    "year": 2025,
+    "pmid": "40490512",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41588-025-02207-0": {
+    "title": "A head-to-head NLR gene pair from wild emmer confers stripe rust resistance in wheat",
+    "pmid": "40490513",
+    "metadata_status": "title_matched",
+    "year": 2025
+  },
+  "https://doi.org/10.1038/s41467-026-79327-6": {
+    "title": "An NLR protein with two distinct LRR domains mediates resistance to wheat powdery mildew",
+    "year": 2026,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/pbi.70704": {
+    "title": "PmD479 is an Unutilized Gene for Powdery Mildew Resistance in Common Wheat",
+    "year": 2026,
+    "pmid": "42340128",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-026-76091-5": {
+    "title": "A transmembrane protein confers the Yr26/Yr24/YrCH42/YrG22-mediated stripe rust resistance in wheat",
+    "year": 2026,
+    "pmid": "42816488",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41477-026-02248-1": {
+    "title": "An NLR-transposase fusion gene from rye provides broadly effective resistance to stripe rust in wheat",
+    "year": 2026,
+    "pmid": "41792268",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/j.1365-313X.2009.04024.x": {
+    "title": "Two different CC-NBS-LRR genes are required for Lr10-mediated leaf rust resistance in tetraploid and hexaploid wheat",
+    "year": 2009,
+    "metadata_status": "title_matched",
+    "pmid": "19769576"
+  },
+  "https://doi.org/10.1073/pnas.0904152106": {
+    "title": "Unlocking wheat genetic resources for the molecular identification of previously undescribed functional alleles at the Pm3 resistance locus",
+    "year": 2009,
+    "metadata_status": "title_matched",
+    "pmid": "19470492"
+  },
+  "https://doi.org/10.1186/1471-2229-10-88": {
+    "title": "Wheat gene bank accessions as a source of new alleles of the powdery mildew resistance gene Pm3: a large scale allele mining project",
+    "year": 2010,
+    "metadata_status": "title_matched",
+    "pmid": "20470444"
+  },
+  "https://doi.org/10.1038/s41588-025-02259-2": {
+    "title": "Genomics-driven discovery of superior alleles and genes for yellow rust resistance in wheat",
+    "year": 2025,
+    "metadata_status": "title_matched",
+    "pmid": "40696174"
+  },
+  "https://doi.org/10.1111/pbi.13609": {
+    "title": "Bulked segregant CGT-Seq-facilitated map-based cloning of a powdery mildew resistance gene originating from wild emmer wheat (Triticum dicoccoides)",
+    "year": 2021,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1016/j.jgg.2022.01.010": {
+    "title": "Functional characterization of powdery mildew resistance gene MlIW172, a new Pm60 allele and its allelic variation in wild emmer wheat",
+    "year": 2022,
+    "metadata_status": "title_matched",
+    "pmid": "35167980"
+  },
+  "https://doi.org/10.1038/ng.3706": {
+    "title": "Wheat Fhb1 encodes a chimeric lectin with agglutinin domains and a pore-forming toxin-like domain conferring resistance to Fusarium head blight",
+    "year": 2016,
+    "metadata_status": "title_matched",
+    "pmid": "27776114"
+  },
+  "https://doi.org/10.1126/science.adp5469": {
+    "title": "A wheat tandem kinase and NLR pair confers resistance to multiple fungal pathogens",
+    "year": 2025,
+    "metadata_status": "title_matched",
+    "pmid": "40146830"
+  },
+  "https://doi.org/10.1126/science.adp5034": {
+    "title": "A wheat tandem kinase activates an NLR to trigger immunity",
+    "year": 2025,
+    "metadata_status": "title_matched",
+    "pmid": "40146821"
+  },
+  "https://doi.org/10.1038/s41467-025-60030-x": {
+    "title": "Divergent molecular pathways govern temperature-dependent wheat stem rust resistance genes",
+    "year": 2025,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-024-50909-6": {
+    "title": "A kinase fusion protein from Aegilops longissima confers resistance to wheat powdery mildew",
+    "year": 2024,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-025-64049-y": {
+    "title": "Paired NLRs originated from Triticum dicoccoides coordinately confer resistance to powdery mildew in wheat",
+    "year": 2025,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41477-021-00971-5": {
+    "title": "Genomics accelerated isolation of a new stem rust avirulence gene–wheat resistance gene pair",
+    "year": 2021,
+    "metadata_status": "title_matched",
+    "pmid": "34294906"
+  },
+  "https://doi.org/10.1038/s41588-026-02850-1": {
+    "title": "An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat",
+    "year": 2026,
+    "metadata_status": "title_matched",
+    "pmid": "43132870"
+  },
+  "https://doi.org/10.1007/s11427-025-2929-6": {
+    "title": "The Yr9 gene encoding a CC-NBS-LRR protein in the 1RS-1BL translocation confers wheat stripe rust resistance",
+    "year": 2025,
+    "metadata_status": "title_matched",
+    "pmid": "40285910"
+  },
+  "https://doi.org/10.1007/s44154-025-00226-9": {
+    "title": "Rapid isolation of Yr9 via MutIsoSeq and QTL analysis of durable stripe rust resistance in wheat cultivar Xingzi 9104",
+    "year": 2025,
+    "metadata_status": "title_matched",
+    "pmid": "40304874"
+  },
+  "https://doi.org/10.1007/s11427-024-2932-5": {
+    "title": "Wheat stripe rust resistance gene Yr9, derived from rye, is a CC-NBS-LRR gene in a highly conserved NLR cluster",
+    "year": 2025,
+    "metadata_status": "title_matched",
+    "pmid": "40285909"
+  },
+  "https://doi.org/10.1016/j.xplc.2025.101541": {
+    "title": "The wheat Yr6 locus, allelic to Pm5, harbors an NLR gene pair conferring stripe rust resistance",
+    "year": 2026,
+    "metadata_status": "title_matched",
+    "pmid": "41035196"
+  },
+  "https://doi.org/10.1016/j.xplc.2024.101132": {
+    "title": "AcRLK2P-1, an LRR receptor protein kinase gene from Agropyron cristatum, confers leaf rust resistance in wheat",
+    "year": 2024,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/pbi.14165": {
+    "title": "Two functional CC-NBS-LRR proteins from rye chromosome 6RS confer differential age-related powdery mildew resistance to wheat",
+    "year": 2024,
+    "metadata_status": "title_matched",
+    "pmid": "38153293"
+  },
+  "https://doi.org/10.1038/s41587-021-01058-4": {
+    "title": "Population genomic analysis of Aegilops tauschii identifies targets for bread wheat improvement",
+    "year": 2022,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1016/j.eng.2026.02.027": {
+    "title": "MutExomeSeq Accelerates the Cloning of PmNCA6 Conferring Powdery Mildew Resistance from Triticum boeoticum",
+    "year": 2026,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-026-69717-1": {
+    "title": "Pm37 as a susceptible Sr22 allele confers resistance to wheat powdery mildew and leaf rust",
+    "year": 2026,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/j.1365-313X.2010.04445.x": {
+    "title": "The wheat Mla homologue TmMla1 exhibits an evolutionarily conserved function against powdery mildew in both wheat and barley",
+    "year": 2011,
+    "metadata_status": "title_matched",
+    "pmid": "21208308"
+  },
+  "https://doi.org/10.1038/s41477-023-01357-5": {
+    "title": "A wheat kinase and immune receptor form host-specificity barriers against the blast fungus",
+    "year": 2023,
+    "metadata_status": "title_matched",
+    "pmid": "36797350"
+  },
+  "https://doi.org/10.1038/s41588-025-02176-4": {
+    "title": "A plant dual-kinase protein traps a pathogen effector to trigger immunity",
+    "year": 2025,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-025-58816-0": {
+    "title": "A wheat CC-NBS-LRR protein Ym1 confers WYMV resistance by recognizing viral coat protein",
+    "year": 2025,
+    "metadata_status": "title_matched",
+    "pmid": "40240346"
+  },
+  "https://doi.org/10.1007/s00122-026-05160-6": {
+    "title": "Structural diversity of Ym2, a gene conferring resistance against Wheat yellow mosaic virus",
+    "year": 2026,
+    "metadata_status": "title_matched",
+    "pmid": "41632301"
+  },
+  "https://doi.org/10.1073/pnas.2214968120": {
+    "title": "Wheat Ym2 originated from Aegilops sharonensis and confers resistance to soil-borne Wheat yellow mosaic virus infection to the roots",
+    "year": 2023,
+    "metadata_status": "title_matched",
+    "pmid": "36897977"
+  },
+  "https://doi.org/10.1038/s41467-023-43643-y": {
+    "title": "A papain-like cysteine protease-released small signal peptide confers wheat resistance to wheat yellow mosaic virus",
+    "year": 2023,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-022-34362-x": {
+    "title": "N6-methyladenosine RNA modification promotes viral genomic RNA stability and infection",
+    "year": 2022,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1038/s41467-026-75397-8": {
+    "title": "The oligosaccharyltransferase TaOST1B promotes viral infection by enhancement of RNA silencing suppression in wheat",
+    "year": 2026,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/pbi.13554": {
+    "title": "A loss-of-function of the dirigent gene TaDIR-B1 improves resistance to Fusarium crown rot in wheat",
+    "year": 2021,
+    "metadata_status": "title_matched",
+    "pmid": "33567136"
+  },
+  "https://doi.org/10.1111/jipb.13478": {
+    "title": "A cell wall invertase modulates resistance to fusarium crown rot and sharp eyespot in common wheat",
+    "year": 2023,
+    "metadata_status": "title_matched",
+    "pmid": "36912577"
+  },
+  "https://doi.org/10.1038/s41467-025-57936-x": {
+    "title": "A TaSnRK1α-TaCAT2 model mediates resistance to Fusarium crown rot by scavenging ROS in common wheat",
+    "year": 2025,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1093/plphys/kiaf685": {
+    "title": "Natural variation in TaRFR1-5B modulates Fusarium head blight resistance via recognition of pTaRIN1-like in wheat",
+    "year": 2026,
+    "metadata_status": "title_matched",
+    "pmid": "41482653"
+  },
+  "https://doi.org/10.1038/s41467-026-80393-z": {
+    "title": "Effective regulation of Ca2+-dependent resistance to Fusarium crown rot through lipid remodeling in wheat",
+    "year": 2026,
+    "metadata_status": "title_matched"
+  }
+}
