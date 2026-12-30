@@ -203,13 +203,55 @@ function paperStates(s){let normalized=str(s).toLowerCase();const map={abstract_
 function renderLiterature(){const meta=$("literatureMeta"),papers=$("papers");clear(papers);if(litState.state==="loading"){meta.textContent=t("Loading literature index…","正在加载文献目录…");return}if(litState.state==="error"){meta.textContent=t("Literature index could not be loaded. No publication count is available.","文献目录暂不可读取，无法报告文献数量。");return}const d=litState.data,items=Array.isArray(d.articles)?[...d.articles].sort((a,b)=>str(b.published).localeCompare(str(a.published))):[];$("literatureQuery").textContent=str(d.query)||t("Search strategy not available.","暂无检索式。");meta.textContent=t("Last update: ","最近更新：")+present(d.updated_at)+" · "+t(items.length+" records",items.length+" 条文献");if(!items.length){papers.appendChild(mk("p",t("No articles in the current update.","本期文献更新暂无记录。")));return}items.forEach(a=>{const art=mk("article",undefined,"paper"),h=mk("h3"),url=safeURL(a.url),title=present(a.title);if(url){const l=mk("a",title);l.href=url;l.rel="noopener noreferrer";l.target="_blank";h.appendChild(l)}else h.textContent=title;art.appendChild(h);art.appendChild(mk("p",[str(a.authors),str(a.journal),str(a.published),a.pmid?"PMID "+str(a.pmid):""].filter(Boolean).join(" · "),"meta"));if(a.topic)art.appendChild(mk("span",str(a.topic),"tag"));art.appendChild(mk("span",paperStates(a.review_status),"tag"));let summary=lang==="zh"?a.summary_zh||a.summary_en:a.summary_en||a.summary_zh;if(summary)art.appendChild(mk("p",str(summary)));else art.appendChild(mk("p",t("No summary supplied.","未提供摘要。")));papers.appendChild(art)})}
 function validSite(code){return typeof code==="string"&&/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(code)}
 let trackerLoaded=false;function enableTracker(d){if(trackerLoaded||d.configured!==true||!validSite(d.site_code))return;trackerLoaded=true;const s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://"+d.site_code+".goatcounter.com/count");document.head.appendChild(s)}
-function renderTraffic(){const meta=$("trafficMeta"),days=$("trafficDays");clear(days);if(trafficState.state==="loading"){meta.textContent=t("Loading traffic statistics…","正在加载访问统计…");return}if(trafficState.state==="error"){meta.textContent=t("Traffic data unavailable. No visitor count can be reported.","访问统计暂不可读取，无法报告访问量。");return}const d=trafficState.data;if(d.configured!==true||!validSite(d.site_code)){meta.textContent=t("Traffic statistics are not enabled. No counts are available.","访问统计尚未启用，暂无访问量数据。");return}const items=(Array.isArray(d.days)?d.days:[]).filter(x=>x&&/^\d{4}-\d{2}-\d{2}$/.test(str(x.date))&&typeof x.views==="number"&&Number.isFinite(x.views)&&x.views>=0).sort((a,b)=>a.date.localeCompare(b.date)).slice(-7);meta.textContent=t("As of ","截至 ")+present(d.updated_at)+(d.source?" · "+t("Source: ","来源：")+str(d.source):"")+(items.length?" · "+t("Reported visits: ","已报告访问量：")+items.reduce((s,x)=>s+x.views,0):" · "+t("Waiting for valid statistics.","等待有效统计数据。"));const max=Math.max(1,...items.map(x=>x.views));items.forEach(x=>{const e=mk("div",undefined,"traffic-day"),bar=mk("div",undefined,"traffic-bar"),fill=mk("span");fill.style.width=100*x.views/max+"%";bar.setAttribute("aria-hidden","true");bar.appendChild(fill);e.append(mk("span",x.date),mk("strong",String(x.views)),bar);days.appendChild(e)})}
+function renderTraffic(){const meta=$("trafficMeta"),days=$("trafficDays");clear(days);if(trafficState.state==="loading"){meta.textContent=t("Loading traffic statistics…","正在加载访问统计…");return}if(trafficState.state==="error"){meta.textContent=t("Traffic data unavailable. No visitor count can be reported.","访问统计暂不可读取，无法报告访问量。");return}const d=trafficState.data;if(d.configured!==true||!validSite(d.site_code)){meta.textContent=t("Traffic statistics are not enabled. No counts are available.","访问统计尚未启用，暂无访问量数据。");return}const items=(Array.isArray(d.days)?d.days:[]).filter(x=>x&&/^\d{4}-\d{2}-\d{2}$/.test(str(x.date))&&typeof x.views==="number"&&Number.isFinite(x.views)&&x.views>=0).sort((a,b)=>a.date.localeCompare(b.date)).slice(-7);meta.textContent=t("Last reported: ","最近统计：")+present(d.updated_at)+(d.source?" · "+t("Source: ","来源：")+str(d.source):"")+(items.length?" · "+t("Reported visits: ","已报告访问量：")+items.reduce((s,x)=>s+x.views,0):" · "+(d.counter_unavailable?t("Public counter unavailable; awaiting data or permission.","公开访问量暂不可用；等待数据或公开计数权限。"):t("Waiting for valid statistics; public count access must be enabled.","等待有效统计数据；需启用公开访问统计。")));const max=Math.max(1,...items.map(x=>x.views));items.forEach(x=>{const e=mk("div",undefined,"traffic-day"),bar=mk("div",undefined,"traffic-bar"),fill=mk("span");fill.style.width=100*x.views/max+"%";bar.setAttribute("aria-hidden","true");bar.appendChild(fill);e.append(mk("span",x.date),mk("strong",String(x.views)),bar);days.appendChild(e)})}
 function applyLanguage(){document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.title=lang==="zh"?"RGW | 小麦抗病基因数据库":"RGW | Resistance Genes of Wheat";document.querySelectorAll("[data-t]").forEach(e=>{const k=e.dataset.t;e.textContent=(lang==="zh"?zhText[k]:enText[k])||enText[k]||e.textContent});$("en").setAttribute("aria-pressed",String(lang==="en"));$("zh").setAttribute("aria-pressed",String(lang==="zh"));$("query").placeholder=t("Gene symbol, disease, donor, protein or publication","基因符号、病害、供体、蛋白类型或论文");document.querySelector("nav").setAttribute("aria-label",t("Primary navigation","主导航"));document.querySelector(".filters").setAttribute("aria-label",t("Gene filters","基因筛选"));document.querySelector(".stats").setAttribute("aria-label",t("Catalog statistics","目录统计"));document.querySelector(".table-wrap").setAttribute("aria-label",t("Gene results table, scroll horizontally when needed","基因查询结果表格，可横向滚动"));options("disease","disease",t("All diseases","全部病害"));options("chr","chromosome",t("All chromosomes","全部染色体"));options("protein","protein",t("All protein types","全部蛋白类型"));sortUI();render();chart("diseaseChart","disease",10);chart("chrChart","chromosome",12);if(selected)detailContents(selected);renderLiterature();renderTraffic()}
 ["en","zh"].forEach(l=>$(l).addEventListener("click",()=>{lang=l;try{localStorage.setItem("rgw-lang",l)}catch(e){}applyLanguage()}));
 $("statGenes").textContent=genes.length;$("statDiseases").textContent=unique(cats("disease")).length;$("statChr").textContent=unique(cats("chromosome")).length;$("statRefs").textContent=unique(genes.flatMap(g=>refList(g).map(r=>refURL(r)||refLabel(r)))).length;
+
+// Public GoatCounter counts are cached by the provider; fetch seven complete UTC
+// days only when the footer is in view, and cache the aggregate snapshot locally.
+let counterRefreshStarted=false;
+function dateISO(d){return d.toISOString().slice(0,10)}
+function publicCount(v){if(typeof v==="number"&&Number.isSafeInteger(v)&&v>=0)return v;if(typeof v==="string"&&/^\d+(?:[,\u00a0\u202f ]\d{3})*$/.test(v.trim())){const n=Number(v.replace(/[^0-9]/g,""));if(Number.isSafeInteger(n))return n}throw Error("Invalid public visit count")}
+async function refreshPublicTraffic(){
+ if(counterRefreshStarted||trafficState.state!=="ready")return;
+ const d=trafficState.data;
+ if(d.configured!==true||!validSite(d.site_code))return;
+ counterRefreshStarted=true;
+ const today=new Date();today.setUTCHours(0,0,0,0);
+ const last=dateISO(new Date(today.getTime()-86400000));
+ const key="rgw-public-traffic-"+d.site_code;
+ try{
+  const cached=JSON.parse(localStorage.getItem(key)||"null");
+  if(cached&&cached.last===last&&Date.now()-cached.at<14400000&&Array.isArray(cached.days)&&cached.days.length===7&&cached.days.every(x=>typeof x.views==="number"&&Number.isSafeInteger(x.views)&&x.views>=0&&/^\d{4}-\d{2}-\d{2}$/.test(x.date))){
+   trafficState={state:"ready",data:{...d,days:cached.days,updated_at:cached.last}};renderTraffic();return;
+  }
+ }catch(e){}
+ try{
+  const result=[];
+  for(let offset=7;offset>=1;offset--){
+   const day=dateISO(new Date(today.getTime()-offset*86400000));
+   const u=new URL("https://"+d.site_code+".goatcounter.com/counter/TOTAL.json");
+   u.searchParams.set("start",day);u.searchParams.set("end",day);
+   const res=await fetch(u.href,{credentials:"omit",referrerPolicy:"no-referrer",cache:"default"});
+   if(!res.ok)throw Error("Public counter unavailable");
+   const body=await res.json();result.push({date:day,views:publicCount(body.count)});
+   if(offset>1)await new Promise(r=>setTimeout(r,400));
+  }
+  try{localStorage.setItem(key,JSON.stringify({last:last,at:Date.now(),days:result}))}catch(e){}
+  trafficState={state:"ready",data:{...d,days:result,updated_at:last}};renderTraffic()
+ }catch(e){ // keep last verified published snapshot; never manufacture zero counts
+  trafficState={state:"ready",data:{...d,counter_unavailable:true}};renderTraffic();
+ }
+}
+function startTrafficWhenVisible(){
+ const footer=$("trafficHeading");
+ if(typeof IntersectionObserver==="function"&&footer){const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();refreshPublicTraffic()}});observer.observe(footer)}else refreshPublicTraffic()
+}
+
 async function loadStatic(path,check,cb){try{const res=await fetch(path,{cache:"no-cache"});if(!res.ok)throw Error("HTTP "+res.status);const d=await res.json();if(!check(d))throw Error("Invalid JSON schema");cb({state:"ready",data:d})}catch(e){cb({state:"error"})}}
 applyLanguage();
 loadStatic("literature.json",d=>d&&Array.isArray(d.articles),s=>{litState=s;renderLiterature()});
-loadStatic("traffic.json",d=>d&&typeof d.configured==="boolean",s=>{trafficState=s;if(s.state==="ready")enableTracker(s.data);renderTraffic()});
+loadStatic("traffic.json",d=>d&&typeof d.configured==="boolean",s=>{trafficState=s;if(s.state==="ready"){enableTracker(s.data);startTrafficWhenVisible()}renderTraffic()});
 })();
 </script></body></html>

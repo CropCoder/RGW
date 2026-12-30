@@ -48,7 +48,7 @@ Current Pages configuration: **Deploy from a branch → main → /(root)**. Auth
 
 ### Visitor statistics / 访问统计
 
-Traffic counts are aggregate visits, not GitHub repository page views. Register a site at [GoatCounter](https://www.goatcounter.com/signup), enable [public visitor counts](https://www.goatcounter.com/help/visitor-counter), and configure the actual public site code in `traffic.json`. No API key or password belongs in this repository. The interface enables the official cookieless counter only when configured. `scripts/update_traffic.py` refreshes the latest seven completed UTC dates from the public counter; on error, it retains the preceding verified snapshot. Counts may lag and may undercount due to blocking or visit deduplication.
+Traffic counts are aggregate visits, not GitHub repository page views. The project has selected GoatCounter, with the public site code `cropcoder`. Enable [public visitor counts](https://www.goatcounter.com/help/visitor-counter) in the provider settings and verify the account email. No API key or password belongs in this repository. Once configured, the official cookieless counter sends visit metrics. When the footer is visible, the browser reads the latest seven completed UTC dates from the public counter, caches only aggregate counts for up to four hours, and distinguishes unavailable data from true zero. `scripts/update_traffic.py` can also refresh a static snapshot; on error, it retains the preceding verified snapshot. Counts may lag and may undercount due to blocking or visit deduplication.
 
 ## Source files / 源文件
 

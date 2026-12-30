@@ -1,6 +1,6 @@
 {
-  "configured": false,
-  "site_code": null,
+  "configured": true,
+  "site_code": "cropcoder",
   "source": "GoatCounter",
   "updated_at": null,
   "days": [],
