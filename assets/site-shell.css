@@ -36,6 +36,9 @@ header .nav .lang-switch button[aria-pressed="true"]{background:#123b59;color:#f
 .rgw-footer-col ul{padding:0;margin:0;list-style:none;display:grid;gap:8px}
 .rgw-footer-col li{font-size:13px;margin:0}
 .rgw-footer-col li a{display:inline-block;padding:1px 0;overflow-wrap:anywhere}
+.rgw-maintainer-contact{margin-top:16px;padding-top:12px;border-top:1px solid #4a6b80;font-size:13px;min-width:0}
+.rgw-maintainer-contact p{margin:0 0 4px;color:#fff;font-weight:700;line-height:1.4}
+.rgw-footer .rgw-maintainer-contact a{display:inline-block;color:#e7f0f8;text-decoration:underline;overflow-wrap:anywhere;max-width:100%}
 .rgw-footer-bottom{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) auto;align-items:center;gap:20px;padding-top:18px;padding-bottom:20px;border-top:1px solid #4a6b80;color:#d0dfe8;font-size:12px}
 .rgw-footer-bottom p{margin:0 0 4px}.rgw-copyright{font-weight:700;color:#e9f2f8}.rgw-release{color:#b7d0e0}.rgw-maintain{color:#e2edf5}
 .rgw-footer .rgw-backtop{border:1px solid #9cb8ca;color:#fff;padding:8px 13px;border-radius:3px;white-space:nowrap;font-weight:700;font-size:12px;justify-self:end}
