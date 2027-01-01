@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2027-01-01",
   "query": "(wheat[tiab] OR Triticum[tiab] OR Aegilops[tiab]) AND (resistan*[tiab] OR susceptib*[tiab] OR immunity[tiab]) AND (rust[tiab] OR mildew[tiab] OR fusarium[tiab] OR septoria[tiab] OR zymoseptoria[tiab] OR blotch[tiab] OR blast[tiab] OR bunt[tiab] OR smut[tiab] OR mosaic[tiab] OR disease[tiab] OR pathogen*[tiab])",
   "articles": [
+    {
+      "pmid": "43204914",
+      "title": "Puccinia striiformis f. sp. tritici-triggered transcriptional and metabolic reprogramming defines Yr15-associated immune signatures in wheat near-isogenic lines",
+      "authors": "K K Chetan, Vaibhav Kumar Singh, Chetan Veeraganti Naveen Prakash et al.",
+      "journal": "Microbiological Research",
+      "published": "2026-12-16",
+      "topic": "Stripe rust",
+      "summary_en": "Near-isogenic line comparison linked Yr15-mediated resistance to transcriptional and metabolic changes, including defense-related pathways. Mechanistic evidence, not a new cloned gene.",
+      "summary_zh": "近等基因系对比揭示 Yr15 介导抗性相关的转录和代谢变化，包括多条防御通路。为机制研究，非新克隆基因。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204914/",
+      "review_status": "abstract_reviewed"
+    },
+    {
+      "pmid": "43190755",
+      "title": "Identification and mapping of QTL for resistance to Fusarium head blight in a durum wheat mapping population",
+      "authors": "Alireza Poursafar, Yueqiang Leng, Shahed Safar et al.",
+      "journal": "Theoretical and Applied Genetics",
+      "published": "2026-12-15",
+      "topic": "Fusarium head blight",
+      "summary_en": "Mapping in a durum–emmer-derived population identified six resistance QTL from the introgression parent and one from Joppa. No causal gene was cloned.",
+      "summary_zh": "硬粒小麦与二粒小麦渗入系的定位群体中，检测到渗入亲本的六个抗赤霉病 QTL 及 Joppa 的一个 QTL；尚非因果基因克隆。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190755/",
+      "review_status": "abstract_reviewed"
+    },
+    {
+      "pmid": "43187648",
+      "title": "The polymorphic wheat stripe rust effector gene AvrYr7 evades Yr7 recognition through sequence and expression variation",
+      "authors": "Danish Ilyas Baig, Mareike Möller, Rita Tam et al.",
+      "journal": "Nature Plants",
+      "published": "2026-12-14",
+      "topic": "Stripe rust",
+      "summary_en": "Identifies a stripe rust fungal effector recognized by wheat Yr7 and provides evidence of receptor–effector interaction. Pathogen-side research, not a new wheat resistance locus.",
+      "summary_zh": "鉴定小麦 Yr7 识别的条锈菌效应蛋白，并提供受体与效应蛋白互作证据。属于病原侧研究，非新小麦抗病位点。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187648/",
+      "review_status": "abstract_reviewed"
+    },
+    {
+      "pmid": "43181675",
+      "title": "Multi-Environment Genomics Resolves Stable Adult-Plant Stripe Rust Resistance Loci and Defence-Associated Haplotypes in Diverse Wheat Germplasm",
+      "authors": "Divya Sharma, Safoora Shafi, Farkhandah Jan et al.",
+      "journal": "Plant, Cell & Environment",
+      "published": "2026-12-13",
+      "topic": "Stripe rust",
+      "summary_en": "Multi-environment GWAS in 5,618 accessions reported stable associations and favorable candidate haplotypes. Association and marker validation do not establish molecular causality.",
+      "summary_zh": "对 5,618 份小麦材料开展多环境 GWAS，获得稳定关联位点及有利候选单倍型；关联和标记验证不等于分子因果验证。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181675/",
+      "review_status": "abstract_reviewed"
+    },
     {
       "pmid": "43174165",
       "title": "Development of Wheat Germplasm Combining Powdery Mildew Resistance Gene MlIW39 and Leaf Rust Resistance Gene Lr13 and a Multiplex PCR Assay for Their Simultaneous Detection",
@@ -12,6 +60,18 @@
       "summary_en": "Marker-assisted pyramiding produced line C10 carrying MlIW39 and Lr13; tested yield traits were comparable to a sister line. Not a new gene clone.",
       "summary_zh": "标记辅助聚合得到同时携带 MlIW39 与 Lr13 的 C10 材料；所测产量性状与姊妹系相近。非新基因克隆。",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43174165/",
+      "review_status": "abstract_reviewed"
+    },
+    {
+      "pmid": "43136169",
+      "title": "Fine Mapping and Candidate Gene Dissection of Pm75, a Novel Powdery Mildew Resistance Gene in Durum Wheat",
+      "authors": "Luning Xiao, Jianing Xu, Guohao Han et al.",
+      "journal": "Plant, Cell & Environment",
+      "published": "2026-12-04",
+      "topic": "Powdery mildew",
+      "summary_en": "Pm75 was delimited to a fine-mapped interval distinct from Pm5; a protein kinase is the leading candidate. Functional cloning is not established.",
+      "summary_zh": "将 Pm75 精细定位于区别于 Pm5 的区间，蛋白激酶为主要候选；尚未建立因果克隆证据。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136169/",
       "review_status": "abstract_reviewed"
     },
     {
@@ -48,6 +108,18 @@
       "summary_en": "CB overexpression improved resistance and protein assays identified an interaction with TaPK; this is a transgenic resistance-mechanism study.",
       "summary_zh": "CB 过表达增强茎基腐病抗性；蛋白互作实验支持其与 TaPK 的关联，属转基因抗性机制研究。",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43112520/",
+      "review_status": "abstract_reviewed"
+    },
+    {
+      "pmid": "43104064",
+      "title": "Map-based cloning and functional characterization of AvrYr7 from Puccinia striiformis f. sp. tritici",
+      "authors": "Yiwen Xu, Jierong Wang, Hualong Guo et al.",
+      "journal": "Nature Plants",
+      "published": "2026-11-27",
+      "topic": "Stripe rust",
+      "summary_en": "Independent mapping and functional assays identify AvrYr7 as a fungal effector associated with Yr7 recognition. This study concerns the pathogen, not cloning a new wheat R gene.",
+      "summary_zh": "独立定位与功能检测鉴定与小麦 Yr7 识别相关的条锈菌效应蛋白 AvrYr7；研究对象为病原菌，非新小麦 R 基因克隆。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104064/",
       "review_status": "abstract_reviewed"
     },
     {

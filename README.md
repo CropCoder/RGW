@@ -23,7 +23,7 @@ RGW is an independent, public, literature-curated scientific resource for diseas
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000/ so that the static JSON resources can load. The main gene dataset is data release 0.3 (95 curated records, ten disease categories). A record is not necessarily a distinct physical locus.
+Open http://localhost:8000/ so that the static JSON resources can load. The main gene dataset is data release 0.4 (95 curated records, ten disease categories). A record is not necessarily a distinct physical locus.
 
 ## Data curation / 数据收录
 
@@ -32,7 +32,7 @@ Open http://localhost:8000/ so that the static JSON resources can load. The main
 - Chromosome names may identify a wheat recipient chromosome or a donor chromosome; they are **not standardized reference coordinates**. Unknown fields are explicitly marked.
 - Named loci supported by molecular cloning and functional evidence are prioritized. Mapping-only candidates and association signals are kept separate from curated cloned genes. Published causal-gene controversies remain flagged.
 - PubMed feed entries are bibliographic metadata and research notes, not proof of a cloned gene. Only after checking primary evidence, allelic relationships, validation and donor identity should the core gene records be updated.
-- Data release 0.3 audited on 2026-12-30. [Data audit and coverage](DATA_AUDIT.md) records additions, corrections, evidence types, source boundaries and unverified fields.
+- Data release 0.4 audited on 2027-01-01 (seven existing records enriched with paper-reported accession metadata; no new loci). Release 0.3 initial audit on 2026-12-30. [Data audit and coverage](DATA_AUDIT.md) records additions, corrections, evidence types, source boundaries and unverified fields.
 
 ### Review literature
 

@@ -1,5 +1,5 @@
-# RGW data release 0.3 | Curation audit
-**Scope date / 审核时间：2026-12-30**
+# RGW data releases 0.3–0.4 | Curation audit
+**Scope date / 审核时间：2027-01-01 (initial comprehensive audit 2026-12-30)**
 
 ## Summary / 主要结果
 RGW release 0.2 contained 71 records. Release 0.3 retains or revises those records and adds 24, giving **95 records covering 10 disease categories and 116 distinct cited studies** (primary cloning papers and related experimental/interpretive studies). Disease counts overlap for multi-disease records. The 95 records do not represent 95 independent physical loci.
@@ -50,3 +50,16 @@ Keep separately as follow-up, not silently inflate the catalogue:
 
 ## Reproducibility / 可重复性
 `curation.psv` is canonical, with record_type, locus_group, aliases, reported gene_id and sequence_accessions. `reference_metadata.json` maps cited URLs to checked bibliographic titles and known years/PMIDs. Rebuild using `python3 build-data.py`. The record type and locus group are editorial fields; even group counts are not a definitive count of physical loci across assemblies and donors. The weekly update must preserve raw evidence and schema, avoid automatic candidate promotion and add source metadata for new citations.
+
+## Release 0.4 | 2027-01-01 metadata enrichment / 既有记录补录
+
+Seven existing records were enriched; the 95 records and disease/evidence counts above remain unchanged. Three additional supporting references bring the distinct gene-catalog citation URLs to 119 (not 119 independent cloning papers). Accession numbers are as explicitly reported in the papers, not an assertion of direct GenBank record inspection. No existing symbols or URLs were changed.
+
+- **Pm26/MlIW170**: TdCNL1 PP781951 and TdCNL5 PP781952, [primary study](https://doi.org/10.1038/s41588-025-02208-z), Data availability. Functional results distinguish necessity in original materials from transgenic activity in tested Fielder.
+- **Pm68/MlIW39/PmWR183**: Pm68 references PQ655406.1 and PQ655412.1 correspond to the two Pm68 members, per [2026 comparative study, section 3.6](https://doi.org/10.3390/plants15203106). [MlIW39 primary report](https://doi.org/10.1038/s41467-025-64052-3) deposits PQ614233–PQ614238 for R1 and PQ614239–PQ614244 for R2, including 8D49 and wild-emmer alleles without individual donor assignments in Data availability; [PmWR183](https://doi.org/10.1038/s41467-025-64049-y) deposits PQ807627 and PQ807628. The branches remain distinct. Pm68 PMID 41073422 and PmWR183 PMID 41073413 added; MlIW39 PMID retained.
+- **PmD479**: NLR148, PX828566, [primary paper](https://doi.org/10.1111/pbi.70704); Chinese Spring homolog is not donor identifier.
+- **Pm7C**: PX991789, [accepted peer-reviewed paper](https://doi.org/10.1038/s41467-026-79327-6), Data availability; PMID 43132789 added. Final version not independently confirmed at this check.
+- **Yr87/Lr85**: PP897794, [primary paper](https://doi.org/10.1038/s41467-024-54068-6), Data availability.
+- **Lr.ace-4A (likely Lr30)**: PI192051.r1.4AG0210600 and PV159345, [PI 192051 donor primary study](https://doi.org/10.1038/s41467-025-64428-5).
+- **Pm21**: Pm21-A1 MF370199, Pm21-B1 MG831540, [2020 allele survey Table 3](https://doi.org/10.3389/fgene.2020.00489); [2025 functional study](https://doi.org/10.1111/pbi.70038) supports B1 from W619414 in tested wheat/barley backgrounds. No new locus.
+- Candidates excluded from cloned counts: [Pm75](https://pubmed.ncbi.nlm.nih.gov/43136169/) (fine-mapped, leading protein kinase candidate); [Pm74](https://doi.org/10.1016/j.cj.2026.07.012) (earlier mapped recessive locus; candidate mlo promoter variant, causal variant not independently established). The latter is a retrospective publisher citation, not a new weekly PubMed result.

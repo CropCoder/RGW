@@ -610,7 +610,7 @@ window.RGW_GENES = [
     "chromosome": "6VS",
     "protein": "NLR",
     "donor": "Dasypyrum villosum",
-    "evidence": "Strong resistance, independent cloning; ortholog Pm12 distinct.",
+    "evidence": "Strong resistance; independent cloning. Ortholog Pm12 is distinct. Allele survey Table 3 identifies Pm21-A1 and Pm21-B1 https://doi.org/10.3389/fgene.2020.00489. The naturally occurring Pm21-B1 from D. villosum W619414 conferred resistance to the tested powdery mildew panels in transgenic wheat and barley https://doi.org/10.1111/pbi.70038.",
     "reference": {
       "title": "Pm21 from Haynaldia villosa Encodes a CC-NBS-LRR Protein Conferring Powdery Mildew Resistance in Wheat",
       "year": 2018,
@@ -625,15 +625,29 @@ window.RGW_GENES = [
         "link": "https://doi.org/10.1016/j.molp.2018.02.013",
         "metadata_status": "title_matched",
         "pmid": "29567451"
+      },
+      {
+        "title": "Genetic Diversity and Evolutionary Analyses Reveal the Powdery Mildew Resistance Gene Pm21 Undergoing Diversifying Selection",
+        "year": 2020,
+        "link": "https://doi.org/10.3389/fgene.2020.00489",
+        "metadata_status": "title_matched",
+        "pmid": "32477413"
+      },
+      {
+        "title": "An NLR receptor confers broad-spectrum resistance to diversified powdery mildew sublineages in wheat and barley",
+        "year": 2025,
+        "link": "https://doi.org/10.1111/pbi.70038",
+        "metadata_status": "title_matched",
+        "pmid": "40163363"
       }
     ],
     "year": 2018,
     "record_type": "cloned_locus",
     "locus_group": "Pm21",
-    "aliases": "",
+    "aliases": "Pm21-A1; Pm21-B1",
     "gene_id": "",
-    "sequence_accessions": "",
-    "audit_note": "Primary bibliographic identifier and title checked; source-level evidence notes retained."
+    "sequence_accessions": "Pm21-A1: MF370199; Pm21-B1: MG831540",
+    "audit_note": "Primary 2018 clone retained. Accession mapping from 2020 Table 3; 2025 functional study supports the B1 branch (PMID 40163363). B1 is a natural allele, not an independent locus."
   },
   {
     "gene": "Pm60/MlWE18/MlIW172",
@@ -2490,8 +2504,8 @@ window.RGW_GENES = [
     "locus_group": "Yr87/Lr85",
     "aliases": "",
     "gene_id": "",
-    "sequence_accessions": "",
-    "audit_note": "Primary bibliographic identifier and title checked; source-level evidence notes retained."
+    "sequence_accessions": "PP897794",
+    "audit_note": "Original study Data availability reports PP897794 for the gene/transcript. Do not infer identical sequences across all donor haplotypes."
   },
   {
     "gene": "Lr.ace-4A (likely Lr30)",
@@ -2520,9 +2534,9 @@ window.RGW_GENES = [
     "record_type": "cloned_locus",
     "locus_group": "Lr.ace-4A (likely Lr30)",
     "aliases": "",
-    "gene_id": "",
-    "sequence_accessions": "",
-    "audit_note": "Primary bibliographic identifier and title checked; source-level evidence notes retained."
+    "gene_id": "PI192051.r1.4AG0210600",
+    "sequence_accessions": "PV159345",
+    "audit_note": "Primary paper (PMC12546576) identifies PI192051.r1.4AG0210600 in the PI 192051 donor assembly and PV159345 as the validated donor genomic clone (including regulatory sequence). Preserve cautious treatment of the Lr30 name."
   },
   {
     "gene": "Pm26/MlIW170",
@@ -2532,7 +2546,7 @@ window.RGW_GENES = [
     "chromosome": "2BS",
     "protein": "Paired NLR",
     "donor": "Wild emmer",
-    "evidence": "TdCNL1 and TdCNL5 pair.",
+    "evidence": "Mutagenesis and gene silencing support the necessity of both TdCNL1 and TdCNL5 in the original backgrounds. In the tested Fielder transgenic background TdCNL1 alone or both genes conferred resistance, whereas TdCNL5 alone did not. Retain the paired NLR classification; do not generalize autonomy across genetic backgrounds.",
     "reference": {
       "title": "An atypical NLR pair TdCNL1/TdCNL5 from wild emmer confers powdery mildew resistance in wheat",
       "year": 2025,
@@ -2553,9 +2567,9 @@ window.RGW_GENES = [
     "record_type": "cloned_locus",
     "locus_group": "Pm26/MlIW170",
     "aliases": "",
-    "gene_id": "",
-    "sequence_accessions": "",
-    "audit_note": "Primary bibliographic identifier and title checked; source-level evidence notes retained."
+    "gene_id": "TdCNL1; TdCNL5",
+    "sequence_accessions": "PP781951; PP781952",
+    "audit_note": "Primary study Data availability: TdCNL1 = PP781951, TdCNL5 = PP781952 (PMID 40490514)."
   },
   {
     "gene": "Pm52/Pm6",
@@ -2598,19 +2612,21 @@ window.RGW_GENES = [
     "chromosome": "2BS",
     "protein": "Paired NLR",
     "donor": "T. durum TRI1796 and wild emmer",
-    "evidence": "Functional paired alleles; MlIW39 study https://doi.org/10.1038/s41467-025-64052-3. The third paired-NLR study independently cloned PmWR183 with mutagenesis, knockout and complementation. These are related functional paired haplotypes, not necessarily identical sequences. Primary studies: https://doi.org/10.1038/s41467-025-64049-y.",
+    "evidence": "Functional paired alleles of related reported loci. MlIW39 study https://doi.org/10.1038/s41467-025-64052-3. PmWR183 was independently cloned with mutagenesis, knockout and complementation; adult-stage resistance was assessed, not assumed at the seedling stage. Primary study https://doi.org/10.1038/s41467-025-64049-y. Related functional pairs are not necessarily identical sequences. Pm68 reference accession assignments are explicitly reported in the comparative study (section 3.6) https://doi.org/10.3390/plants15203106.",
     "reference": {
       "title": "An NLR pair in the Pm68 locus confers powdery mildew resistance in durum and common wheat",
       "year": 2025,
       "link": "https://doi.org/10.1038/s41467-025-64048-z",
-      "metadata_status": "title_matched"
+      "metadata_status": "title_matched",
+      "pmid": "41073422"
     },
     "references": [
       {
         "title": "An NLR pair in the Pm68 locus confers powdery mildew resistance in durum and common wheat",
         "year": 2025,
         "link": "https://doi.org/10.1038/s41467-025-64048-z",
-        "metadata_status": "title_matched"
+        "metadata_status": "title_matched",
+        "pmid": "41073422"
       },
       {
         "title": "Two complementary NLRs from wild emmer wheat confer powdery mildew resistance",
@@ -2623,16 +2639,24 @@ window.RGW_GENES = [
         "title": "Paired NLRs originated from Triticum dicoccoides coordinately confer resistance to powdery mildew in wheat",
         "year": 2025,
         "link": "https://doi.org/10.1038/s41467-025-64049-y",
-        "metadata_status": "title_matched"
+        "metadata_status": "title_matched",
+        "pmid": "41073413"
+      },
+      {
+        "title": "Screening Central Asian Wheat Germplasm for Powdery Mildew Resistance and Molecular Characterization of Disease Resistance Genes",
+        "year": 2026,
+        "link": "https://doi.org/10.3390/plants15203106",
+        "metadata_status": "title_matched",
+        "pmid": "42943059"
       }
     ],
     "year": 2025,
     "record_type": "cloned_locus",
     "locus_group": "Pm68/MlIW39/PmWR183",
     "aliases": "Pm68; MlIW39; PmWR183",
-    "gene_id": "",
-    "sequence_accessions": "",
-    "audit_note": "Primary bibliographic identifier and title checked; source-level evidence notes retained."
+    "gene_id": "Pm68 branch: Pm68-1; Pm68-2; MlIW39 branch: MlIW39-R1; MlIW39-R2; PmWR183 branch: PmWR183-NLR1; PmWR183-NLR2",
+    "sequence_accessions": "Pm68-1: PQ655406.1; Pm68-2: PQ655412.1; MlIW39-R1 series: PQ614233; PQ614234; PQ614235; PQ614236; PQ614237; PQ614238; MlIW39-R2 series: PQ614239; PQ614240; PQ614241; PQ614242; PQ614243; PQ614244; PmWR183-NLR1: PQ807627; PmWR183-NLR2: PQ807628",
+    "audit_note": "Identifiers follow branch-specific paper deposits, not direct GenBank inspection. The Pm68 reference assignments are from the 2026 comparative study (PMC13708471, section 3.6). MlIW39 R1/R2 series include 8D49 and wild emmer alleles; individual donor-to-accession assignments were not stated in the original Data availability section. PmWR183 accessions match its original study exactly; CRA029696 is RNA-seq, not a cloned-gene accession."
   },
   {
     "gene": "Sr6",
@@ -2977,14 +3001,16 @@ window.RGW_GENES = [
       "title": "An NLR protein with two distinct LRR domains mediates resistance to wheat powdery mildew",
       "year": 2026,
       "link": "https://doi.org/10.1038/s41467-026-79327-6",
-      "metadata_status": "title_matched"
+      "metadata_status": "title_matched",
+      "pmid": "43132789"
     },
     "references": [
       {
         "title": "An NLR protein with two distinct LRR domains mediates resistance to wheat powdery mildew",
         "year": 2026,
         "link": "https://doi.org/10.1038/s41467-026-79327-6",
-        "metadata_status": "title_matched"
+        "metadata_status": "title_matched",
+        "pmid": "43132789"
       }
     ],
     "year": 2026,
@@ -2992,8 +3018,8 @@ window.RGW_GENES = [
     "locus_group": "Pm7C",
     "aliases": "",
     "gene_id": "",
-    "sequence_accessions": "",
-    "audit_note": "Early peer-reviewed accepted article; final published version should be rechecked."
+    "sequence_accessions": "PX991789",
+    "audit_note": "Early peer-reviewed accepted article (PMID 43132789), Data availability specifies PX991789. Donor chromosome 7C; Chinese Spring 7D is syntenic. Final Version of Record still not independently verified."
   },
   {
     "gene": "PmD479",
@@ -3024,9 +3050,9 @@ window.RGW_GENES = [
     "record_type": "cloned_locus",
     "locus_group": "PmD479",
     "aliases": "",
-    "gene_id": "",
-    "sequence_accessions": "",
-    "audit_note": "Primary bibliographic identifier and title checked; source-level evidence notes retained."
+    "gene_id": "NLR148",
+    "sequence_accessions": "PX828566",
+    "audit_note": "Primary paper identifies NLR148 (research name) as PmD479, PX828566 (PMC13398706). TraesCS2B03G1573100 is a Chinese Spring homolog, not the donor gene ID."
   },
   {
     "gene": "PmNCA6",

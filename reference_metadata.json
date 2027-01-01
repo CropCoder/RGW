@@ -375,7 +375,8 @@
   "https://doi.org/10.1038/s41467-025-64048-z": {
     "title": "An NLR pair in the Pm68 locus confers powdery mildew resistance in durum and common wheat",
     "year": 2025,
-    "metadata_status": "title_matched"
+    "metadata_status": "title_matched",
+    "pmid": "41073422"
   },
   "https://doi.org/10.1038/s41467-025-64052-3": {
     "title": "Two complementary NLRs from wild emmer wheat confer powdery mildew resistance",
@@ -410,7 +411,8 @@
   "https://doi.org/10.1038/s41467-026-79327-6": {
     "title": "An NLR protein with two distinct LRR domains mediates resistance to wheat powdery mildew",
     "year": 2026,
-    "metadata_status": "title_matched"
+    "metadata_status": "title_matched",
+    "pmid": "43132789"
   },
   "https://doi.org/10.1111/pbi.70704": {
     "title": "PmD479 is an Unutilized Gene for Powdery Mildew Resistance in Common Wheat",
@@ -496,7 +498,8 @@
   "https://doi.org/10.1038/s41467-025-64049-y": {
     "title": "Paired NLRs originated from Triticum dicoccoides coordinately confer resistance to powdery mildew in wheat",
     "year": 2025,
-    "metadata_status": "title_matched"
+    "metadata_status": "title_matched",
+    "pmid": "41073413"
   },
   "https://doi.org/10.1038/s41477-021-00971-5": {
     "title": "Genomics accelerated isolation of a new stem rust avirulence gene–wheat resistance gene pair",
@@ -636,6 +639,24 @@
   "https://doi.org/10.1038/s41467-026-80393-z": {
     "title": "Effective regulation of Ca2+-dependent resistance to Fusarium crown rot through lipid remodeling in wheat",
     "year": 2026,
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.3390/plants15203106": {
+    "title": "Screening Central Asian Wheat Germplasm for Powdery Mildew Resistance and Molecular Characterization of Disease Resistance Genes",
+    "year": 2026,
+    "pmid": "42943059",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.3389/fgene.2020.00489": {
+    "title": "Genetic Diversity and Evolutionary Analyses Reveal the Powdery Mildew Resistance Gene Pm21 Undergoing Diversifying Selection",
+    "year": 2020,
+    "pmid": "32477413",
+    "metadata_status": "title_matched"
+  },
+  "https://doi.org/10.1111/pbi.70038": {
+    "title": "An NLR receptor confers broad-spectrum resistance to diversified powdery mildew sublineages in wheat and barley",
+    "year": 2025,
+    "pmid": "40163363",
     "metadata_status": "title_matched"
   }
 }
