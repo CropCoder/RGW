@@ -8,13 +8,13 @@ RGW is an independent, public, literature-curated scientific resource for diseas
 
 ## Platform / 平台
 
-- Unified institutional-style bilingual header and footer on the catalog and every record page. The language switch stays visible at the right of the navigation; footer links group research, curation and open-development resources.
+- Unified institutional-style bilingual header and enterprise-style footer on the catalog, all record pages, and both legal pages. The footer presents the project mission, research resources, evidence and curation, open collaboration, and legal/privacy links.
 - Faceted catalog with live contextual counts, multiple selections (OR within a facet, AND across facets), scoped search, removable filter chips, sorting and pagination. The URL records the search state so results can be bookmarked or shared. No login is required.
 - Each gene record has its own static URL, for example [Lr10](https://cropcoder.github.io/RGW/genes/lr10/) and [Fhb1/TaHRC](https://cropcoder.github.io/RGW/genes/fhb1-tahrc/). Opening the record from the catalog carries the selected query back to the catalog. Gene symbols, donor names and original bibliographic titles remain as reported.
 - Weekly PubMed literature surveillance with bilingual research notes and evidence status. The newest PubMed studies do not become cloned-gene records automatically.
 - Public feedback through GitHub Issues; a GitHub account is needed only to submit or discuss an issue.
 - The website does not offer dataset export controls. Static resources are necessarily readable from a public source repository.
-- An accessible seven-day visitor line chart uses GoatCounter when a valid site is configured. It otherwise reports that analytics is disabled or unavailable, not zero.
+- Public visit counters and the traffic chart have been removed (interface v0.7). Optional maintenance analytics remains separate from the footer, with an opt-out in the [privacy policy](https://cropcoder.github.io/RGW/privacy/).
 - Pure HTML, CSS and JavaScript; no web server, registration or user database.
 
 ## Quick start / 本地预览
@@ -47,20 +47,24 @@ A weekly RGW literature review searches PubMed with overlapping date windows, ve
 
 Current Pages configuration: **Deploy from a branch → main → /(root)**. Authenticated maintainer commits trigger the Pages build. A commit made using a workflow's default `GITHUB_TOKEN` does not trigger branch-source Pages builds. Do not run two independent writers to the literature index.
 
-### Visitor statistics / 访问统计
+### Optional analytics and privacy / 隐私与可选分析
 
-Traffic counts are aggregate visits, not GitHub repository page views. The project has selected GoatCounter, with the public site code `cropcoder`. Enable [public visitor counts](https://www.goatcounter.com/help/visitor-counter) in the provider settings and verify the account email. No API key or password belongs in this repository. Once configured, the official cookieless counter sends visit metrics. When the footer is visible, the browser reads the latest seven completed UTC dates from the public counter, caches only aggregate counts for up to four hours, and distinguishes unavailable data from true zero. The responsive SVG trend chart includes an accessible daily count table; missing dates are gaps rather than zero values. The same footer is rendered on all individual records. `scripts/update_traffic.py` can also refresh a static snapshot; on error, it retains the preceding verified snapshot. Counts may lag and may undercount due to blocking or visit deduplication.
+The public traffic display has been retired. `assets/analytics.js` only loads the previously selected GoatCounter counter when the production host and site configuration match and local/browser privacy preferences allow it. No public seven-day counter endpoint is queried, and the old public aggregate-cache key is cleared when possible. The analytics path excludes search query parameters; the configured referrer is empty and automatic events are disabled. No account, advertising, or user database. The legal pages do not load GoatCounter and the privacy page provides a local opt-out preference. GitHub Pages security logs remain subject to GitHub's own policy. Historical provider account settings or records are unchanged.
+
+[Privacy policy](https://cropcoder.github.io/RGW/privacy/) · [Copyright & reuse](https://cropcoder.github.io/RGW/copyright/).
+
 
 ## Source files / 源文件
 
-- `index.html` / catalog UI; `assets/site-shell.css`, `assets/site-shell.js` / common responsive header and bilingual footer; `assets/traffic-chart.css`, `assets/traffic-chart.js` / shared visitor line chart and public analytics handling.
+- `index.html` / catalog UI; `assets/site-shell.css`, `assets/site-shell.js` / common responsive header and bilingual footer; `assets/analytics.js` / optional maintenance analytics, independent of the footer.
 - `curation.psv` / canonical curated gene records; `python3 build-data.py` regenerates `data.js`, `genes.json`, `genes.tsv` and the static gene detail pages. Commit all generated additions/changes together.
 - `generate-gene-pages.py` and `genes/detail-template.html` / generator and bilingual shared template. `genes/<slug>/index.html` is a real static entry point; slugs derive from the lower-case gene symbol, replacing non-ASCII-alphanumeric runs with a hyphen. The generator checks for duplicate slugs. Existing generated routes are retained when a record is removed, showing an honest missing-record state.
 - `genes/detail.js`, `genes/detail.css` / shared record rendering and styles. Each detail page reads the same root `data.js`, so data edits do not require separate record content maintenance.
 - `reference_metadata.json` / cited primary-study bibliographic titles and known identifiers.
 - `DATA_AUDIT.md` / audit methodology, coverage, and limitations.
 - `literature.json` / PubMed literature feed and research notes.
-- `traffic.json` / aggregate visitor statistic configuration and verified snapshot.
+- `traffic.json` / existing GoatCounter configuration (historical snapshot fields retained; no public count display).
+- `privacy/index.html` and `copyright/index.html` / bilingual public policies; `assets/policy.css`, `assets/policy.js` / policy layout and language/preferences. Update the footer release label in both policies when a data release advances.
 - `CONTRIBUTING.md` and GitHub issue templates / corrections and feedback.
 
 ## Contribution & citation

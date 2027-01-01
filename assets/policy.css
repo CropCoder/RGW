@@ -1,0 +1,33 @@
+/* Standalone bilingual legal pages, matching the RGW academic UI. */
+:root{--navy:#123b59;--blue:#005ea2;--text:#202e37;--muted:#526372;--line:#d5dee5;--light:#f3f7fa;--focus:#2491ff;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--text);font:15px/1.6 Arial,"Helvetica Neue",Helvetica,"PingFang SC","Microsoft YaHei",sans-serif}
+[hidden]{display:none!important}
+a{color:var(--blue);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+a:hover{color:#163f64}button,input{font:inherit}button{cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:1376px;margin:auto;padding:0 36px}
+.skip{position:absolute;left:-9999px;z-index:100}.skip:focus{left:8px;top:8px;background:white;padding:10px}
+.masthead{background:var(--navy);color:white}.masthead .wrap{display:flex;align-items:center;justify-content:space-between;min-height:77px}
+.brand{display:flex;align-items:center;color:white;text-decoration:none}.brand:hover{color:white;text-decoration:none}.brand b{font-size:26px;letter-spacing:.01em}
+.navframe{border-bottom:1px solid var(--line)}.nav a{display:block;color:#263e50;font-weight:600;text-decoration:none}.lang-switch button{background:transparent;border:1px solid #a4b5c4;color:#355772}
+.policy-main{background:#fff}.policy-inner{max-width:1220px;padding-top:30px;padding-bottom:50px}
+.policy-crumb{font-size:13px;color:var(--muted);margin:0 0 20px}.policy-heading{border-bottom:1px solid var(--line);padding:0 0 20px;margin-bottom:28px}
+.policy-kicker{color:#52728b;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px;margin:0 0 4px}
+.policy-heading h1{font-size:36px;color:var(--navy);line-height:1.22;margin:0 0 7px}
+.policy-heading p:not(.policy-kicker){margin:6px 0;color:var(--muted)}.policy-heading .policy-date{font-size:13px}
+.policy-grid{display:grid;grid-template-columns:minmax(174px,220px) minmax(0,1fr);gap:42px;align-items:start}
+.policy-sidebar{border:1px solid var(--line);border-top:3px solid #6388a4;background:#f6f9fb;padding:19px 15px}.policy-sidebar h2{font-size:15px;margin:0 0 11px;color:var(--navy)}
+.policy-sidebar ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}.policy-sidebar a{display:block;font-size:14px}.policy-sidebar a[aria-current="page"]{font-weight:700;color:var(--navy);text-decoration:none}
+.policy-section{margin:0 0 27px;scroll-margin-top:8px}.policy-section h2,.policy-preferences h2{font-size:20px;color:var(--navy);line-height:1.35;margin:0 0 10px}
+.policy-section p,.policy-preferences p{margin:0 0 11px;overflow-wrap:anywhere}
+.policy-content{max-width:870px;min-width:0}.policy-preferences{border:1px solid #c7d6e1;border-left:4px solid #477ca1;background:#f4f8fb;padding:18px 20px;margin:18px 0 0;scroll-margin-top:12px}
+.optout{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);cursor:pointer}.optout input{width:18px;height:18px;accent-color:#005ea2}
+.pref-status{font-size:13px;color:#244b65;margin:10px 0!important}.policy-small{font-size:13px;color:var(--muted)}
+.citation-example{padding:14px 17px;background:#f4f7f9;border-left:3px solid #6388a4;margin:14px 0;overflow-wrap:anywhere}
+code{font-size:.9em;background:#f2f5f7;padding:2px 4px;border-radius:2px;overflow-wrap:anywhere}
+@media(max-width:1050px){.wrap{padding-left:24px;padding-right:24px}.policy-grid{gap:28px}}
+@media(max-width:760px){.wrap{padding-left:18px;padding-right:18px}.policy-inner{padding-top:23px;padding-bottom:35px}.policy-grid{grid-template-columns:1fr;gap:23px}.policy-sidebar ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.policy-heading h1{font-size:29px}.policy-section h2,.policy-preferences h2{font-size:18px}}
+@media(max-width:460px){.wrap{padding-left:14px;padding-right:14px}.policy-heading h1{font-size:27px}.policy-sidebar{padding:14px}.policy-preferences{padding:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
